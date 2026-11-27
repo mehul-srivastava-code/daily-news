@@ -1,20 +1,20 @@
-Here are a few different styles of random text, depending on what you need it for:
+Here are a few different styles of random text, depending on what you need:
 
-### 1. Creative / Narrative Snippet
-> The copper teapot began to whistle just as the power went out. Mark didn’t move; he stayed sitting at the edge of the worn sofa, watching the afternoon sunlight stretch across the hardwood floor. Somewhere three floors below, a bicycle bell rang twice, followed by the muffled laughter of neighborhood kids heading toward the park.
+### 1. Creative / Surreal (Story snippet)
+> The antique brass barometer clicked twice, then began spinning counter-clockwise. Outside, the rain wasn’t falling down; it was drifting lazily sideways, carrying the faint scent of roasted almonds and old library books. Martha adjusted her thick spectacles, took a slow sip of lukewarm chamomile tea, and decided that the collapse of local physics could wait until after she finished her crossword puzzle.
 
-### 2. Pure Surreal / Dream Logic (Completely Random)
-> Blueberries rarely attend council meetings on Tuesdays, mostly because the velvet armchairs keep forgetting how to speak French. A brass pocket watch melted into a puddle of lukewarm jazz, convincing the streetlamp outside that it was actually a dandelion in disguise. Do not fold the gravity before lunchtime.
+### 2. Whimsical / Dream-like (Poetic nonsense)
+> Velvet bicycles pedal across paper bridges while neon marmalade drips quietly from the edges of the horizon. Nobody told the orchestra that the cellos were carved from frozen honeycomb, but the bees were polite enough to buzz in the key of G minor. A single glass marble rolls down an endless staircase, counting the seconds between yellow and Tuesday.
 
-### 3. Sci-Fi / Technobabble
-> Sub-orbital relay Delta has decoupled from the primary array. Technicians are advised to bypass the secondary thermal regulators and reroute atmospheric telemetry through the auxiliary quantum buffer. If ionization exceeds 4.2 gigahertz, initiate an immediate magnetic purge of the central manifold.
+### 3. Mundane / Slice of Life (Casual thoughts)
+> I am almost entirely certain that left shoes wear out twice as fast as right ones. Also on today's agenda: buy oat milk, find the missing remote behind the couch cushions, and figure out why the hallway light flickers only when the microwave runs. If the train is delayed again this morning, I might seriously consider rollerblading to work.
 
-### 4. Overheard Everyday Dialogue
-> "I specifically told him that the yellow wire went to the kitchen, not the garage. Now every time someone turns on the blender, the porch light flickers like a haunted house. I'm not calling him back—we're just going to have to learn to live without smoothies after dark."
+### 4. Sci-Fi Technobabble (Fake technical jargon)
+> Recalibrating the sub-harmonic flux capacitor may induce a temporary phase drift across the tertiary cooling array. Ensure that the quantum manifold is securely shielded against high-frequency tachyon bleeding before initiating the primary plasma drive, otherwise the automated diagnostic telemetry will permanently desynchronize.
 
-### 5. Classic Placeholder (Standard Lorem Ipsum)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+### 5. Classic Placeholder (Standard *Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
 ***
 
-*If you need a specific type of text (e.g., a specific word count, marketing copy, poetry, or code), let me know!*
+*If you need a specific length (e.g., 500 words), format (paragraphs, single words), or theme, let me know!*
