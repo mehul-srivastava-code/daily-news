@@ -1,23 +1,24 @@
-Here are a few different styles of random text depending on what you need:
+Here are a few different types of random text, depending on what you need:
 
-**1. The Dreamlike / Surreal**
-> A clockwork pelican nested on the broken traffic light, trading copper pennies for shiny candy wrappers. The pavement smelled faintly of burnt toast and forgotten birthdays, while clouds shaped like upside-down teacups drifted lazily toward the eastern horizon. Nobody thought to question the sudden appearance of the violin music coming from inside the sewer grates.
+### 1. Quirky Story Snippet (Creative)
+> Professor Montgomery had spent forty-two years studying the migratory patterns of dust motes. He was entirely convinced that by Tuesday, the dust would spell out a very polite apology for ruining the living room carpet. Meanwhile, his cat, Barnaby, sat on the mantelpiece, secretly running an offshore shell company.
 
-**2. Sci-Fi Micro-Fiction**
-> Orbital Relay 9-Bravo lost telemetry precisely when the aurora turned an impossible shade of violet. The night-shift technician didn’t bother checking the manual; she just reached over, flicked the auxiliary dampener switch, and whispered, "Not again." In the silence that followed, the bulkhead door began to hum.
+### 2. Sci-Fi / Cyberpunk (Atmospheric)
+> Sub-level 4 smelled of ozone and damp cardboard. Maya wiped the condensation off her visor, listening to the distant drone of the auxiliary scrubbers spooling down. "The core is stable," she said into the static-heavy comms, "but the rats down here have glow-in-the-dark teeth, and I'd really like my extraction team now."
 
-**3. Philosophical / Observational**
-> Have you ever noticed how a Tuesday feels entirely different from a Thursday? One carries the heavy luggage of a week just begun, while the other already has one foot out the door toward the weekend. Time isn't a straight line—it’s an accordion that expands when you're bored and collapses entirely when you're finally having fun.
+### 3. Stream of Consciousness (Absurd / Random)
+> Blueberries taste how the color purple feels on a cloudy Sunday. If you stare at an avocado long enough, it goes from rock-solid to absolute mush during the three seconds you blinked. Why do elevator doors close slowly until you're running for them? The refrigerator just made a noise like a small synthesizer, and frankly, I agree with it.
 
-**4. Pure Nonsense / Gibberish**
-> Plivvet kranzic fluffle-wump! The zorking pelver squinked across the marn-field, entirely oblivious to the glimb of the frobbish wenders. By the time the blonket struck twelve, seven quonks had already evaporated into purple mist.
+### 4. Corporate Placeholder (Modern "Lorem Ipsum")
+> The quarterly sync indicated that cross-functional alignment remains paramount across all decentralized nodes. By prioritizing bandwidth optimization and leveraging low-hanging operational synergies, the agile pipeline can mitigate downstream bottlenecks without disrupting the core stakeholder experience.
 
-**5. English Placeholder Text (Alternative to *Lorem Ipsum*)**
-> The quick brown fox decided against jumping, opting instead for a comfortable nap in the late afternoon sun. Nearby, several paragraphs queued up patiently, waiting for a graphic designer to insert them into an unfinished brochure layout. Words flowed across the margins without carrying any urgent burden of truth or consequence.
+### 5. Classic Latin (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
 
 ***
 
 **Need something specific?** Let me know if you want:
-* A specific word/character count
-* Traditional Latin *Lorem Ipsum*
-* A specific genre (fantasy, horror, corporate email, dialogue)
+* A specific word count
+* Text for typing practice
+* A specific genre (horror, fantasy, poetry, etc.)
+* Pure gibberish/random characters
