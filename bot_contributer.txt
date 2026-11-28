@@ -1,30 +1,23 @@
-Here are a few different styles of random text depending on what you need it for:
+Here are a few different types of random text, depending on what you need it for:
 
----
+### 1. Whimsical & Creative (Fun/Absurd)
+> The neon cactus blinked twice before ordering a double espresso. Somewhere in the attic, an antique trombone learned how to float, much to the dismay of the resident dust bunnies. If you listen closely, the clouds hum in B-flat on alternating Tuesdays. Never trust a squirrel wearing a monocle, especially if it offers you financial advice about acorns.
 
-### 1. Whimsical / Creative Fiction
-> The clockmaker on the corner of Elm and Twelfth never used gears. Instead, he wound his pocket watches with dried lavender and half-remembered secrets. By Tuesday afternoon, the entire street smelled faintly of chamomile and nostalgia. A stray tabby cat sat atop the rusted blue mailbox, blinking slowly at a streetlamp that only flickered whenever someone nearby thought of an old friend. 
+### 2. Overheard Conversation (Everyday/Vague)
+> I told him the keys were under the flowerpot, but he insisted on checking the refrigerator first. It doesn’t make any sense. We were supposed to meet at noon, but the traffic near the bridge was completely blocked by a parade of geese. Just leave the package on the porch and make sure the dog doesn't eat the receipt.
 
----
-
-### 2. Sci-Fi / Technobabble
-> Sub-layer 4 handshake initiated. Orbital telemetry uplink failed to decouple from the primary relay, causing a micro-drift of 0.04 milliseconds across the atmospheric grid. Deploying auxiliary coolant baffles before the neon capacitor array reaches critical thermal load. Stand by for bio-synthetic proxy verification via encrypted quantum transit.
-
----
-
-### 3. Stream of Consciousness / Everyday Thoughts
-> Left shoes always wear down faster than right shoes. Is it the way I step off the train, or just bad pavement? The coffee tasted like burnt hazelnuts this morning, but I drank it anyway because the rain had started early and the radiator made that persistent ticking sound again. Remind me to buy blue pens tomorrow. Not black—definitely blue.
-
----
+### 3. Sci-Fi / Tech Babble
+> Quantum flux detected in sector 9G. Rerouting secondary subroutines through the magnetic dampener failed to initialize. Please recalibrate the optical prism to prevent hyper-spacial drift across the primary node. Atmospheric stabilizers are currently operating at 43% efficiency.
 
 ### 4. Classic Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
 
----
+### 5. Completely Random One-Liners
+* Bicycles dream exclusively in shades of yellow.
+* A runaway microwave was elected mayor of the local pond.
+* Always check if gravity is properly plugged in before jumping.
+* Seven wooden spoons formed a secret society behind the toaster.
+* The map didn't show roads, only places where cats like to nap.
 
-### 5. Pure Nonsense / Surreal Gibberish
-> Flimmering vorks plumed softly over the bramble-crank. Torpidly, a snood of zenthoric glims echoed against the velvet truncheon. *Klipp-zorp, fendle, quarn.* The marble had forgotten how to roll, so it simply hummed a minor seventh until the wallpaper turned inside out.
-
----
-
-*If you need a specific type of text (e.g., exact word count, fake reviews, dialogue, coding placeholders), let me know!*
+### 6. Pure Keyboard Gibberish
+> `fj8#mK9!vL2@pZq__99aB&xR1^tYo*0wQ~dF4!kM`
