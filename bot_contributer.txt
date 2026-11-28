@@ -1,26 +1,38 @@
-Here are a few different types of random text, depending on what you need them for:
+Here are a few different styles of random text, depending on what you need it for:
 
-### 1. Realistic / Narrative Paragraph
-> The brass clock on the mantelpiece ticked with an exaggerated rhythm, filling the quiet afternoon. Outside, a light drizzle tapped against the windowpane, blurring the streetlights into soft halos of amber and gold. Sarah closed her notebook, took a slow sip of cooling chamomile tea, and wondered if the courier would actually arrive before the storm fully set in. 
+---
 
-### 2. Random, Unrelated Sentences (Good for typing or testing)
-* The neon sign flickered twice before buzzing like an angry hornet.
-* She wondered if the laws of physics applied to missing left socks.
-* A rusty bicycle leaned patiently against the overgrown ivy wall.
-* Tomorrow’s forecast calls for scattered clouds and unexpected nostalgia.
-* Always check the tire pressure before launching a hot-air balloon.
+### 1. Narrative & Atmospheric (Coherent Paragraphs)
 
-### 3. Classic Design Placeholder (Lorem Ipsum)
-> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.*
+**The Antique Shop:**
+> The brass clock on the mantle ticked backwards every Tuesday, though nobody in the shop cared enough to fix it. Rain tapped a dull, rhythmic jazz against the bay window, where three ceramic frogs guarded a pile of yellowed sheet music from 1924. Somewhere in the back, the smell of roasted chicory mingled with dry cedar, and the shop cat slowly opened one emerald eye to inspect a stranger’s muddy boots.
 
-### 4. Sci-Fi / Tech Jargon
-> System diagnostics completed across Sector 7. The primary coolant levels are stabilizing at roughly 84%, but intermittent telemetry spikes suggest a minor desynchronization in the primary relay. Stand by for manual override sequence; do not disengage the magnetic seals until the pressure drops below critical threshold.
+**The Space Station:**
+> Hydroponics Bay 4 was the only place aboard the station that smelled like damp earth. Lin adjusted her goggles, gently checking the underside of an experimental glowing moss clinging to the titanium wall. Outside the triple-paned viewport, Jupiter spun silently, a swirling storm of cream and rust, completely oblivious to the fact that her moisture sensors were flashing a low-voltage warning.
 
-### 5. Pure Random Characters (For password or data testing)
-> `k9#mP$2vL!xQ8&wZ1@rT7*bN4^yF0`  
-> `vB89-xKd2-0LmP-44Tq-Zz11`  
-> `Wj?9#f@2L!x$8vK*1pQ&7zR^`
+---
 
-***
+### 2. Standalone Random Sentences (Great for testing)
 
-*If you need a specific length, tone, or format (e.g., business, fantasy, single words, or 500 words), let me know!*
+* The mechanical crane preferred folding origami napkins over lifting steel beams.
+* Never trust a recipe that measures vanilla extract in "polite suggestions."
+* The subway train arrived three minutes early, causing collective panic among the commuters.
+* A quiet breeze swept through the library, turning pages that hadn't been read in forty years.
+* He kept a jar of mismatched marbles on his desk to explain how his thoughts worked on Mondays.
+* Neon reflections smeared across the wet asphalt like spilled watercolor paint.
+
+---
+
+### 3. Classic Placeholder (Lorem Ipsum)
+
+> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.*
+
+---
+
+### 4. High-Entropy / Nonsensical (For UI/Code Testing)
+
+> `delta-99-falcon :: glimmering_syntax // 4892-alpha-beta // obsidian.quarry // neon_whisper_77 :: [BUFFER_OVERFLOW: potato_protocol] :: 91823746501928374`
+
+---
+
+*If you need something specific (like a certain word count, technical jargon, fantasy dialogue, or pure gibberish), let me know!*
