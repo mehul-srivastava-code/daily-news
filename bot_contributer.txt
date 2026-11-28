@@ -1,20 +1,30 @@
-Here are a few different styles of random text, depending on what you need it for:
+Here are a few different styles of random text depending on what you need it for:
 
-### 1. Creative / Fiction Style (Natural reading)
-> The clock on the mantelpiece struck thirteen, but nobody in the room seemed to notice. Outside, the rain tasted faintly of peppermint, washing over the cobblestones and pooling around the glowing roots of the iron lamp posts. Arthur adjusted his spectacles, took another sip of his cold tea, and wondered if he had accidentally left the front door open in 1984.
+---
 
-### 2. Standard Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+### 1. Whimsical / Creative Fiction
+> The clockmaker on the corner of Elm and Twelfth never used gears. Instead, he wound his pocket watches with dried lavender and half-remembered secrets. By Tuesday afternoon, the entire street smelled faintly of chamomile and nostalgia. A stray tabby cat sat atop the rusted blue mailbox, blinking slowly at a streetlamp that only flickered whenever someone nearby thought of an old friend. 
 
-### 3. Quirky / Stream-of-Consciousness
-> Bananas rarely attend formal dinners, mostly due to their deep-seated aversion to black-tie attire. Meanwhile, an echo bounced off the kitchen tile, desperately searching for a sound it had forgotten how to make. If you ever ask a cloud for directions, don't be surprised if you end up arriving squarely in the middle of next Tuesday.
+---
 
-### 4. Corporate / Tech Buzzword Jargon
-> By leveraging synergistic paradigms, our cross-functional teams aim to disrupt the current deliverable ecosystem. We are optimizing bandwidth to facilitate end-to-end, agile scalability, ensuring that all stakeholders can pivot seamlessly into a proactive, cloud-native future.
+### 2. Sci-Fi / Technobabble
+> Sub-layer 4 handshake initiated. Orbital telemetry uplink failed to decouple from the primary relay, causing a micro-drift of 0.04 milliseconds across the atmospheric grid. Deploying auxiliary coolant baffles before the neon capacitor array reaches critical thermal load. Stand by for bio-synthetic proxy verification via encrypted quantum transit.
 
-### 5. Pure Gibberish (For testing code or character limits)
-> Ghlaksd poiu-0982 mnzbxcv! Qwerty flkjsd-884 nvaoeirupq. Xcnvm, zoeiury tlan-40291 bnv! Lsakjdfh923847 ytuwieopqzx. 
+---
 
-***
+### 3. Stream of Consciousness / Everyday Thoughts
+> Left shoes always wear down faster than right shoes. Is it the way I step off the train, or just bad pavement? The coffee tasted like burnt hazelnuts this morning, but I drank it anyway because the rain had started early and the radiator made that persistent ticking sound again. Remind me to buy blue pens tomorrow. Not black—definitely blue.
 
-*Need a specific word count, language, or theme? Just let me know!*
+---
+
+### 4. Classic Placeholder (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+
+---
+
+### 5. Pure Nonsense / Surreal Gibberish
+> Flimmering vorks plumed softly over the bramble-crank. Torpidly, a snood of zenthoric glims echoed against the velvet truncheon. *Klipp-zorp, fendle, quarn.* The marble had forgotten how to roll, so it simply hummed a minor seventh until the wallpaper turned inside out.
+
+---
+
+*If you need a specific type of text (e.g., exact word count, fake reviews, dialogue, coding placeholders), let me know!*
