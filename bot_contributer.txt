@@ -1,23 +1,20 @@
-Here are a few different types of random text, depending on what you need it for:
+Here is a mix of random texts in different styles. Choose the one that fits what you need:
 
-### 1. Whimsical & Creative (Fun/Absurd)
-> The neon cactus blinked twice before ordering a double espresso. Somewhere in the attic, an antique trombone learned how to float, much to the dismay of the resident dust bunnies. If you listen closely, the clouds hum in B-flat on alternating Tuesdays. Never trust a squirrel wearing a monocle, especially if it offers you financial advice about acorns.
+### 1. The Creative / Story Snippet
+> The neon sign outside the motel buzzed in a steady B-flat, casting a sickly pink glow over the cracked vinyl seats. Arthur stirred his lukewarm coffee, watching the headlights sweep across the ceiling. Somewhere down the highway, a thunderstorm was brewing, smelling of hot asphalt and copper pennies. He reached into his coat pocket, just to make sure the key was still there.
 
-### 2. Overheard Conversation (Everyday/Vague)
-> I told him the keys were under the flowerpot, but he insisted on checking the refrigerator first. It doesn’t make any sense. We were supposed to meet at noon, but the traffic near the bridge was completely blocked by a parade of geese. Just leave the package on the porch and make sure the dog doesn't eat the receipt.
+### 2. The Absurdist / Weird
+> If penguins had access to basic spreadsheet software, the global supply of frozen herring would collapse by next Tuesday. It is a little-known fact that the moon is secretly operated by three tired badgers taking turns on a stationary bicycle. Please do not give the toaster any sudden ultimatums.
 
-### 3. Sci-Fi / Tech Babble
-> Quantum flux detected in sector 9G. Rerouting secondary subroutines through the magnetic dampener failed to initialize. Please recalibrate the optical prism to prevent hyper-spacial drift across the primary node. Atmospheric stabilizers are currently operating at 43% efficiency.
+### 3. Sci-Fi / Technical Jargon
+> Initializing sub-orbital data sequence. Quantum telemetry indicates a 3.4% flux deviation across the tertiary magnetic dampeners. Autonomous override has been suppressed by proxy server 90-Omega. Ensure all auxiliary cooling manifolds are flushed prior to atmospheric re-entry.
 
-### 4. Classic Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+### 4. Dreamy / Poetic
+> Memory is an echo that slowly forgets who made the first sound. We spent that whole summer waiting for the sky to turn completely blue, but it stayed the color of bruised slate. Bridges were crossed before they were built, and every train left exactly three minutes before anyone bought a ticket.
 
-### 5. Completely Random One-Liners
-* Bicycles dream exclusively in shades of yellow.
-* A runaway microwave was elected mayor of the local pond.
-* Always check if gravity is properly plugged in before jumping.
-* Seven wooden spoons formed a secret society behind the toaster.
-* The map didn't show roads, only places where cats like to nap.
+### 5. Classic Filler (English "Lorem Ipsum")
+> The quiet forest stood tall under the early morning mist. Far away, the gentle hum of the river could be heard winding through the rocky canyon. Birds began to scatter across the pale horizon, searching for seeds among the dew-covered grass. Everything was still, patient, and untouched by the noise of the waking city.
 
-### 6. Pure Keyboard Gibberish
-> `fj8#mK9!vL2@pZq__99aB&xR1^tYo*0wQ~dF4!kM`
+***
+
+*If you need something specific—like actual **Lorem Ipsum**, a **specific word count**, or a **specific genre**—just let me know!*
