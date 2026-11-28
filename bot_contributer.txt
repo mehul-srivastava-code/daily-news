@@ -1,20 +1,30 @@
 Here are a few different styles of random text depending on what you need them for:
 
-### 1. Creative / Surreal (Fun to read)
-> The grandfather clock struck thirty-four times before the tea finally turned purple. A family of paper cranes had taken up residence in the acoustic guitar, softly rustling every time the wind changed its mind. Nobody mentioned the fact that gravity was running about ten minutes behind schedule today, mostly because the breakfast toast was already getting cold.
+---
 
-### 2. Classic Placeholder (Standard *Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+### 1. Literary / Narrative
+> The rain rattled against the copper roof of the greenhouse like a fistful of loose buttons. Martha wiped a circle of condensation from the glass, peering out into the twilight. Between the overgrown ferns, an antique brass pocket watch hung suspended from an invisible thread, ticking backward with absolute confidence. She reached for her lantern, wondering if the garden had finally decided to speak.
 
-### 3. Sci-Fi / Cyberpunk Snippet
-> Neon bleed tinted the rain-soaked asphalt of Sector 7 in streaks of electric cyan and dead amber. Jax dusted off the rusted terminal connector, waiting for the boot sequence to cycle through the corrupted sector drives. The signal hummed—faint, rhythmic, and definitely not human. 
+---
+
+### 2. Whimsical / Absurdist
+> Professor Barnaby the badger had long insisted that gravity was merely a polite suggestion made by the earth to keep teacups from wandering off. His latest experiment involved sixty-four helium-infused blueberries, an embroidered velvet waistcoat, and an unapologetic disregard for the fourth dimension. The local mice watched with mild concern and copious amounts of cheddar.
+
+---
+
+### 3. Sci-Fi / Cyberpunk
+> Sub-sector 9 hummed under the pressure of twenty thousand bootleg cooling conduits. Neon pink glare washed over the chrome plating of the courier's left forearm as she calibrated the sub-dermal interface. The payload was locked: forty terabytes of cold-storage memory, cold as liquid nitrogen, steadily burning a hole through her encrypted firewall.
+
+---
 
 ### 4. Corporate Buzzword Jargon
-> Moving forward, we need to proactively leverage cross-functional synergies to optimize our core deliverables. By pivoting our low-hanging fruit toward agile, cloud-native bandwidth, our stakeholders can maximize touchpoint velocity and drive holistic paradigm shifts across Q3 and beyond.
+> In order to pivot toward synergistic scalability, our leadership must proactively leverage cross-functional bandwidth across the entire digital ecosystem. By democratizing actionable touchpoints and optimizing our cloud-native paradigm, we can systematically eliminate friction and drive frictionless value propositions into the next fiscal quarter.
 
-### 5. Pure Random Characters (For passwords or code testing)
-> `k8#mX$91vQ!zLp@7Wd^40bYt*E2&jR9q-Mv!5xP8`
+---
 
-***
+### 5. Classic *Lorem Ipsum* (Placeholder)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
-*If you need a specific type of text (e.g., a specific word count, fantasy, technical, or totally scrambled letters), just let me know!*
+---
+
+*Need something specific? (e.g., exact word/character count, gibberish/purely random letters, dialog, fantasy, or coding logs?)*
