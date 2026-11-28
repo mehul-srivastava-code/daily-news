@@ -1,20 +1,20 @@
-Here is a mix of random texts in different styles. Choose the one that fits what you need:
+Here are a few different types of random text, depending on what you need it for:
 
-### 1. The Creative / Story Snippet
-> The neon sign outside the motel buzzed in a steady B-flat, casting a sickly pink glow over the cracked vinyl seats. Arthur stirred his lukewarm coffee, watching the headlights sweep across the ceiling. Somewhere down the highway, a thunderstorm was brewing, smelling of hot asphalt and copper pennies. He reached into his coat pocket, just to make sure the key was still there.
+### 1. Creative / Story Snippet
+> The clocktower didn’t strike twelve; it struck thirteen. A quiet hum vibrated through the damp cobblestones as the streetlights flickered from amber to an electric, buzzing violet. In the alley behind the closed bakery, an old brass radio clicked on by itself, broadcasting a weather report for a city that hadn't existed for fifty years.
 
-### 2. The Absurdist / Weird
-> If penguins had access to basic spreadsheet software, the global supply of frozen herring would collapse by next Tuesday. It is a little-known fact that the moon is secretly operated by three tired badgers taking turns on a stationary bicycle. Please do not give the toaster any sudden ultimatums.
+### 2. Quirky & Humorous
+> If penguins had internet access, would they complain about the price of fresh mackerel, or would they just post memes about polar bears? Statistically speaking, you have probably swallowed at least one thought today that wasn't entirely yours, mostly because a brightly colored billboard told you to crave a taco at 9:00 AM.
 
-### 3. Sci-Fi / Technical Jargon
-> Initializing sub-orbital data sequence. Quantum telemetry indicates a 3.4% flux deviation across the tertiary magnetic dampeners. Autonomous override has been suppressed by proxy server 90-Omega. Ensure all auxiliary cooling manifolds are flushed prior to atmospheric re-entry.
+### 3. Sci-Fi / Cyberpunk
+> Memory buffers are leaking into the primary ocular feed again. Neon reflections on the rainy asphalt keep decoding as raw hex code instead of colors. If the auxiliary power cell drops below twelve percent, don’t bother running a diagnostic—just make sure the offline map to the scrap market in Sector 4 is cached.
 
-### 4. Dreamy / Poetic
-> Memory is an echo that slowly forgets who made the first sound. We spent that whole summer waiting for the sky to turn completely blue, but it stayed the color of bruised slate. Bridges were crossed before they were built, and every train left exactly three minutes before anyone bought a ticket.
+### 4. Surreal / Dreamlike
+> Velvet teacups balanced on a tightrope made of forgotten passwords. The refrigerator began humming a waltz in B-flat minor, which the potted fern seemed to appreciate, unfurling a single leaf to take notes. Outside the window, the clouds folded neatly into origami cranes and drifted south for the evening.
 
-### 5. Classic Filler (English "Lorem Ipsum")
-> The quiet forest stood tall under the early morning mist. Far away, the gentle hum of the river could be heard winding through the rocky canyon. Birds began to scatter across the pale horizon, searching for seeds among the dew-covered grass. Everything was still, patient, and untouched by the noise of the waking city.
+### 5. Classic Placeholder (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
-***
+---
 
-*If you need something specific—like actual **Lorem Ipsum**, a **specific word count**, or a **specific genre**—just let me know!*
+*If you need a specific type (e.g., longer, technical, specific character count, or completely nonsensical gibberish), just let me know!*
