@@ -1,20 +1,20 @@
-Here are a few different types of random text, depending on what you need it for:
+Here are a few different styles of random text, depending on what you need:
 
 ### 1. Creative / Story Snippet
-> The clocktower didn’t strike twelve; it struck thirteen. A quiet hum vibrated through the damp cobblestones as the streetlights flickered from amber to an electric, buzzing violet. In the alley behind the closed bakery, an old brass radio clicked on by itself, broadcasting a weather report for a city that hadn't existed for fifty years.
+> The clock on the mantle began ticking backward, but only when the cat blinked. Outside, the midnight fog smelled faintly of roasted almonds and damp paper. Julian adjusted his woolen scarf, still entirely unsure whether he had arrived five minutes early or three centuries too late. He reached for the heavy brass knocker, but before his fingers made contact, the door drifted open on silent hinges.
 
-### 2. Quirky & Humorous
-> If penguins had internet access, would they complain about the price of fresh mackerel, or would they just post memes about polar bears? Statistically speaking, you have probably swallowed at least one thought today that wasn't entirely yours, mostly because a brightly colored billboard told you to crave a taco at 9:00 AM.
+### 2. Design Placeholder (Readable Alternative to *Lorem Ipsum*)
+> Blueprints often fold along the seams of forgotten intentions. As the baseline shifts toward the horizon, subtle gradients compensate for the absence of natural lighting. Good typography is rarely noticed; it simply holds the architecture together while the negative space does the heavy lifting. Double-check the margins before sending the final proofs to print.
 
-### 3. Sci-Fi / Cyberpunk
-> Memory buffers are leaking into the primary ocular feed again. Neon reflections on the rainy asphalt keep decoding as raw hex code instead of colors. If the auxiliary power cell drops below twelve percent, don’t bother running a diagnostic—just make sure the offline map to the scrap market in Sector 4 is cached.
+### 3. Sci-Fi / Tech Babble
+> **System Alert:** Sub-orbital resonance has exceeded standard calibration parameters by 14.2%. The chronal dampeners in Sector 9 are cycling through alternate polarity states, causing minor gravitational shearing along the outer hull. All maintenance drones are advised to disengage from the primary conduits until the optical flux stabilizes.
 
-### 4. Surreal / Dreamlike
-> Velvet teacups balanced on a tightrope made of forgotten passwords. The refrigerator began humming a waltz in B-flat minor, which the potted fern seemed to appreciate, unfurling a single leaf to take notes. Outside the window, the clouds folded neatly into origami cranes and drifted south for the evening.
+### 4. Pure Stream of Consciousness / Surreal
+> A parade of yellow umbrellas marched up an escalator made of lukewarm wax. Someone dropped a silver coin down a well that only echoed on alternate Tuesdays. The radio played an orchestra composed entirely of dry leaves, squeaking sneakers, and electric hums. Seven kilograms of geometric optimism, neatly folded into an envelope addressed to no one in particular.
 
-### 5. Classic Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+### 5. Casual Everyday Message
+> "Did you ever figure out where we parked? I’m currently standing near the giant neon sign by exit B, but my phone is at 6% and it just started sprinkling. Also, remind me never to let Marcus pick the restaurant again—I’m pretty sure the soup was just warm tap water with oregano."
 
----
+***
 
-*If you need a specific type (e.g., longer, technical, specific character count, or completely nonsensical gibberish), just let me know!*
+*Need something specific (e.g., a exact word count, classic Latin Lorem Ipsum, or a specific genre)? Just let me know!*
