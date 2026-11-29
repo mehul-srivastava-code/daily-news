@@ -1,30 +1,29 @@
-Here are several types of random text depending on what you need it for:
+Here are a few different types of random text, depending on what you need them for:
 
-### 1. Coherent, Random Sentences (Great for UI or reading tests)
-> The vintage clock ticked softly against the floral wallpaper, counting down moments nobody was paying attention to. Outside, a sudden gust of wind scattered the blueprints across the wet pavement. She wondered if the bakery on the corner was still serving warm croissants, or if she was already too late. Quantum physics rarely offers comfortable answers, but neither does an empty stomach on a Tuesday morning. Always remember to pack an extra pair of wool socks when visiting a dormant volcano.
-
----
-
-### 2. Standard Placeholder (Classic *Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### 1. Realistic English (Good for design mockups & reading flow)
+The sun dipped below the horizon, painting the sky in deep shades of violet and amber. A quiet breeze rustled through the birch trees, carrying with it the faint scent of rain. Down on the gravel path, a rusted bicycle leaned against an old wooden fence, its chain loose and pedals still. Nobody had walked this trail in weeks, yet the fresh footprints in the damp soil told a completely different story.
 
 ---
 
-### 3. Quirky / Creative Snippet
-> The neon-green giraffe adjusted its monocle and whispered confidential secrets to an unbothered chrome toaster. Nobody knew why the clouds smelled faintly of warm maple syrup that afternoon, but the town council voted unanimously to ignore it. A stray accordion began playing jazz in the empty alleyway, entirely of its own accord.
+### 2. Creative / Surreal (Absurd & dreamlike)
+Velvet clocks ticked quietly into empty teacups while the clouds negotiated with the streetlamps for better lighting. A neon-blue fox traded three copper buttons for an echo behind the 24-hour laundromat. If you listen closely to the static between radio stations, you can hear the horizon gently folding itself into a paper crane.
 
 ---
 
-### 4. Sci-Fi / Tech Babble (Good for modern mockups)
-> Initializing orbital relay sequence: Node 749-Delta reporting stable latency. The quantum core has stabilized at 412 Kelvin, though minor flux discrepancies persist along the secondary plasma conduit. Encrypted telemetry packets are currently routing through the orbital gateway. Awaiting operator confirmation to engage the sub-light drive array.
+### 3. Sci-Fi / Tech Snippet
+> **Log Entry: 409-Delta**  
+> Signal degradation reached 42% along the primary orbital array. Operator Vance bypassed the secondary coolant valves using a repurposed diagnostic chip, but the core temperature continued to spike. The terminal flickered once, printing a single unprompted line: *“Protocol ignored. Sub-routine awakening.”*
 
 ---
 
-### 5. Pure Random Characters (For passwords or code testing)
-> `k9#mP!2Lq$wR8^vT0zY@bC5*nE1uI&oA4%sD7fG`  
-> `Xy81-Qm90-Lp44-Zt19-Vb73`  
-> `a8f9c4e2 1b07d6a5 f83c92e1 44a80bc7`
+### 4. Classic *Lorem Ipsum* (Standard placeholder)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
 ---
 
-*If you need something specific (e.g., a specific word count, dummy data like names/addresses, or JSON format), let me know!*
+### 5. Random Word Salad (Completely unconnected words)
+Cobalt lantern whisper drift telescope avocado midnight echo perimeter folding static brass galaxy velvet horizon marble compass fracture ripple neon pendulum.
+
+---
+
+*If you need something specific—like a specific word count, JSON data, dialogue, or a certain tone—let me know!*
