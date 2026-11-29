@@ -1,38 +1,30 @@
-Here are a few different styles of random text, depending on what you need it for:
+Here are a few different styles of random text depending on what you need them for:
 
 ---
 
-### 1. Narrative & Atmospheric (Coherent Paragraphs)
-
-**The Antique Shop:**
-> The brass clock on the mantle ticked backwards every Tuesday, though nobody in the shop cared enough to fix it. Rain tapped a dull, rhythmic jazz against the bay window, where three ceramic frogs guarded a pile of yellowed sheet music from 1924. Somewhere in the back, the smell of roasted chicory mingled with dry cedar, and the shop cat slowly opened one emerald eye to inspect a stranger’s muddy boots.
-
-**The Space Station:**
-> Hydroponics Bay 4 was the only place aboard the station that smelled like damp earth. Lin adjusted her goggles, gently checking the underside of an experimental glowing moss clinging to the titanium wall. Outside the triple-paned viewport, Jupiter spun silently, a swirling storm of cream and rust, completely oblivious to the fact that her moisture sensors were flashing a low-voltage warning.
+### 1. Whimsical / Creative Fiction
+> The antique brass kettle began to hum a tune nobody recognized, least of all the ginger cat sleeping inside the hollowed-out encyclopedia. Outside, the rain fell in reverse—tiny, stubborn droplets tapping politely against the underside of the autumn leaves. Arthur checked his pocket watch; it was twenty minutes past purple, which meant the evening mail train would likely arrive yesterday.
 
 ---
 
-### 2. Standalone Random Sentences (Great for testing)
-
-* The mechanical crane preferred folding origami napkins over lifting steel beams.
-* Never trust a recipe that measures vanilla extract in "polite suggestions."
-* The subway train arrived three minutes early, causing collective panic among the commuters.
-* A quiet breeze swept through the library, turning pages that hadn't been read in forty years.
-* He kept a jar of mismatched marbles on his desk to explain how his thoughts worked on Mondays.
-* Neon reflections smeared across the wet asphalt like spilled watercolor paint.
+### 2. Modern Placeholder (English Alternative to *Lorem Ipsum*)
+> Every thoughtful design begins with an unspoken balance between structure and empty space. While the northern hills remained shrouded in early morning mist, the maintenance crew verified the alignment of the perimeter beacons. Consistent layout testing across multiple resolutions ensures that visual hierarchy remains intact, even when unexpected typographical changes occur midway through production.
 
 ---
 
-### 3. Classic Placeholder (Lorem Ipsum)
-
-> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.*
-
----
-
-### 4. High-Entropy / Nonsensical (For UI/Code Testing)
-
-> `delta-99-falcon :: glimmering_syntax // 4892-alpha-beta // obsidian.quarry // neon_whisper_77 :: [BUFFER_OVERFLOW: potato_protocol] :: 91823746501928374`
+### 3. Sci-Fi / Cyberpunk Flavor
+> Sub-orbital telemetry arrays calibrated at 41.8 megahertz failed to penetrate the dense ion veil surrounding Sector 9. Warning lights flickered across terminal seven as secondary coolant valves vented ionized vapor into the exhaust manifolds. Somewhere in the deep storage bay, an auxiliary power unit hummed back to life without human input, initiating an unscheduled data purge.
 
 ---
 
-*If you need something specific (like a certain word count, technical jargon, fantasy dialogue, or pure gibberish), let me know!*
+### 4. Everyday Casual / Dialogue
+> "I’m almost certain we left the car keys on the kitchen counter next to the half-eaten mango," Sarah said, rummaging through a drawer full of mismatched charging cables and dead batteries. Liam didn't look up from his laptop. "Unless the dog learned how to open cupboards again, they're probably deep inside the couch cushions."
+
+---
+
+### 5. Pure Random Word Stream (Word Salad)
+> Cobalt whisper telescope driftwood echo velvet trajectory midnight umbrella canyon origami pendulum saffron whisper eclipse kettle lantern porcelain glacier.
+
+---
+
+*If you need a specific type of text (e.g., standard Latin **Lorem Ipsum**, a specific word count, code snippets, or a particular genre), let me know!*
