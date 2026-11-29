@@ -1,30 +1,30 @@
-Here are a few different styles of random text depending on what you need them for:
+Here are several types of random text depending on what you need it for:
+
+### 1. Coherent, Random Sentences (Great for UI or reading tests)
+> The vintage clock ticked softly against the floral wallpaper, counting down moments nobody was paying attention to. Outside, a sudden gust of wind scattered the blueprints across the wet pavement. She wondered if the bakery on the corner was still serving warm croissants, or if she was already too late. Quantum physics rarely offers comfortable answers, but neither does an empty stomach on a Tuesday morning. Always remember to pack an extra pair of wool socks when visiting a dormant volcano.
 
 ---
 
-### 1. Whimsical / Creative Fiction
-> The antique brass kettle began to hum a tune nobody recognized, least of all the ginger cat sleeping inside the hollowed-out encyclopedia. Outside, the rain fell in reverse—tiny, stubborn droplets tapping politely against the underside of the autumn leaves. Arthur checked his pocket watch; it was twenty minutes past purple, which meant the evening mail train would likely arrive yesterday.
+### 2. Standard Placeholder (Classic *Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 ---
 
-### 2. Modern Placeholder (English Alternative to *Lorem Ipsum*)
-> Every thoughtful design begins with an unspoken balance between structure and empty space. While the northern hills remained shrouded in early morning mist, the maintenance crew verified the alignment of the perimeter beacons. Consistent layout testing across multiple resolutions ensures that visual hierarchy remains intact, even when unexpected typographical changes occur midway through production.
+### 3. Quirky / Creative Snippet
+> The neon-green giraffe adjusted its monocle and whispered confidential secrets to an unbothered chrome toaster. Nobody knew why the clouds smelled faintly of warm maple syrup that afternoon, but the town council voted unanimously to ignore it. A stray accordion began playing jazz in the empty alleyway, entirely of its own accord.
 
 ---
 
-### 3. Sci-Fi / Cyberpunk Flavor
-> Sub-orbital telemetry arrays calibrated at 41.8 megahertz failed to penetrate the dense ion veil surrounding Sector 9. Warning lights flickered across terminal seven as secondary coolant valves vented ionized vapor into the exhaust manifolds. Somewhere in the deep storage bay, an auxiliary power unit hummed back to life without human input, initiating an unscheduled data purge.
+### 4. Sci-Fi / Tech Babble (Good for modern mockups)
+> Initializing orbital relay sequence: Node 749-Delta reporting stable latency. The quantum core has stabilized at 412 Kelvin, though minor flux discrepancies persist along the secondary plasma conduit. Encrypted telemetry packets are currently routing through the orbital gateway. Awaiting operator confirmation to engage the sub-light drive array.
 
 ---
 
-### 4. Everyday Casual / Dialogue
-> "I’m almost certain we left the car keys on the kitchen counter next to the half-eaten mango," Sarah said, rummaging through a drawer full of mismatched charging cables and dead batteries. Liam didn't look up from his laptop. "Unless the dog learned how to open cupboards again, they're probably deep inside the couch cushions."
+### 5. Pure Random Characters (For passwords or code testing)
+> `k9#mP!2Lq$wR8^vT0zY@bC5*nE1uI&oA4%sD7fG`  
+> `Xy81-Qm90-Lp44-Zt19-Vb73`  
+> `a8f9c4e2 1b07d6a5 f83c92e1 44a80bc7`
 
 ---
 
-### 5. Pure Random Word Stream (Word Salad)
-> Cobalt whisper telescope driftwood echo velvet trajectory midnight umbrella canyon origami pendulum saffron whisper eclipse kettle lantern porcelain glacier.
-
----
-
-*If you need a specific type of text (e.g., standard Latin **Lorem Ipsum**, a specific word count, code snippets, or a particular genre), let me know!*
+*If you need something specific (e.g., a specific word count, dummy data like names/addresses, or JSON format), let me know!*
