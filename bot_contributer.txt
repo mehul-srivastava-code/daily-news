@@ -1,47 +1,28 @@
-Here are a few different types of random text, depending on what you need them for:
+Here are a few different styles of random text depending on what you need them for:
+
+### 1. Classic Placeholder (Lorem Ipsum)
+> "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
 
 ---
 
-### 1. Completely Random & Unrelated Sentences
-*(Good for natural language processing testing or creative prompts)*
-
-* The neon teapot hummed quietly on the wooden table, ignoring the rainy afternoon outside.
-* A flock of bluebirds organized their migration based entirely on jazz chord progressions.
-* Always check the expiration date on emergency flare guns before going into the basement.
-* The clock ticked counter-clockwise for three minutes, but nobody in the elevator noticed.
-* Baking sourdough bread in zero gravity requires an unreasonable amount of duct tape.
+### 2. Creative / Narrative
+> "The antique clock on the mantelpiece ticked backward for exactly three seconds, but no one in the room noticed. Outside, a light drizzle turned the pavement into a dark mirror reflecting flickering streetlights. A stray black cat paused beneath an awning, flicked its ears toward the distant rumble of thunder, and vanished into the shadows of the alley."
 
 ---
 
-### 2. A Short, Atmospheric Story Paragraph
-*(Good for testing reading layouts, typography, or UI design)*
-
-> The harbor smelled of salt, rusted iron, and damp cedar shavings. At the end of Pier 14, an old vending machine flickered yellow, spitting out lukewarm sodas to anyone carrying vintage currency. Daniel checked his watch—it was 3:42 AM, and the fog had finally rolled in thick enough to hide the silhouette of the lighthouse. He pulled his coat collar tight and stepped down into the damp wooden hull of the skiff.
+### 3. Sci-Fi / Tech-Babble
+> "Warning: Orbital telemetry indicates an unexpected energy spike in Sector 9. Rerouting auxiliary coolant to the primary flux conduits now. If the quantum stabilization field drops below 14%, initiate immediate subspace decoupling. Stand by for automated diagnostic reboot."
 
 ---
 
-### 3. Classic Placeholder Text (Lorem Ipsum)
-*(Standard graphic design and typesetting dummy text)*
-
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### 4. Absurd / Surreal (Truly Random)
+> "Purple teacups negotiate treaties on the surface of the moon using origami cranes as currency. If the toaster demands your Wi-Fi password, remind it that Tuesday was replaced by a small cloud of lavender scent. Remember to fold your shadows neatly before going to sleep."
 
 ---
 
-### 4. Technical / Modern Business Filler
-*(Good for dashboard mockups or modern app prototypes)*
-
-> Streamlining the core infrastructure requires decoupling our legacy microservices from the centralized data pipeline. By optimizing cache hit ratios across distributed nodes, latency across edge networks drops by approximately 18%. Stakeholders should review the quarterly latency benchmarks before approving phase two deployments.
+### 5. Casual / Everyday
+> "Did anyone remember to pick up the keys from the kitchen counter? We’re already running fifteen minutes late, and traffic near the bridge is always awful at this hour. If we miss the reservation, we might as well just grab tacos on the way back."
 
 ---
 
-### 5. Alphanumeric / String Data
-*(Good for database stress tests, regex testing, or dummy IDs)*
-
-* `k8X#9mP-2vLq@1z`
-* `8849-0128-4491-0392`
-* `7f:a3:09:eb:41:d2`
-* `TX_99a8b1c4e72f0`
-
----
-
-*If you need a specific type of text (e.g., a specific word count, dialogue, coding snippets, or a particular language/tone), let me know!*
+*If you need a specific type (e.g., a specific word count, dummy data, fake product reviews, code-like text), let me know!*
