@@ -1,29 +1,28 @@
-Here are a few different types of random text, depending on what you need them for:
+Here are a few different styles of random text, depending on what you need it for:
 
-### 1. Realistic English (Good for design mockups & reading flow)
-The sun dipped below the horizon, painting the sky in deep shades of violet and amber. A quiet breeze rustled through the birch trees, carrying with it the faint scent of rain. Down on the gravel path, a rusted bicycle leaned against an old wooden fence, its chain loose and pedals still. Nobody had walked this trail in weeks, yet the fresh footprints in the damp soil told a completely different story.
-
----
-
-### 2. Creative / Surreal (Absurd & dreamlike)
-Velvet clocks ticked quietly into empty teacups while the clouds negotiated with the streetlamps for better lighting. A neon-blue fox traded three copper buttons for an echo behind the 24-hour laundromat. If you listen closely to the static between radio stations, you can hear the horizon gently folding itself into a paper crane.
+### 1. Narrative / Creative Fiction (Good for reading samples)
+> The rain didn't fall straight; it spiraled around the rusted lamppost like silver ribbons. Arthur checked his pocket watch, its hands frozen at 3:14 since the night of the festival. A stray cat with mismatched eyes watched him from atop a stack of damp wooden crates, entirely unbothered by the chill rising from the cobblestones. Somewhere down by the canal, a foghorn groaned, heavy and mournful against the quiet midnight air.
 
 ---
 
-### 3. Sci-Fi / Tech Snippet
-> **Log Entry: 409-Delta**  
-> Signal degradation reached 42% along the primary orbital array. Operator Vance bypassed the secondary coolant valves using a repurposed diagnostic chip, but the core temperature continued to spike. The terminal flickered once, printing a single unprompted line: *“Protocol ignored. Sub-routine awakening.”*
+### 2. Absurdist / Quirky Nonsense (Good for creative prompts)
+> Velvet teacups rarely survive the winter migration across the kitchen counter, especially when gravity takes an unscheduled coffee break. If you fold a Tuesday three times, it rarely turns into an accordion—more often, it just becomes a slightly confused pigeon. The purple algorithm tried to whisper to the radiator, hoping to negotiate a temporary truce before the static electricity season officially opened.
 
 ---
 
-### 4. Classic *Lorem Ipsum* (Standard placeholder)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+### 3. Corporate Jargon (Good for mockups and UI design)
+> To optimize our cross-functional deliverables, we must leverage agile paradigms and pivot toward decentralized synergy. By sunsetting legacy workflows, our team bandwidth can accommodate granular deep-dives into mission-critical KPIs. Moving forward, let’s touch base offline to ensure our low-hanging fruit seamlessly integrates with long-term stakeholder bandwidth.
 
 ---
 
-### 5. Random Word Salad (Completely unconnected words)
-Cobalt lantern whisper drift telescope avocado midnight echo perimeter folding static brass galaxy velvet horizon marble compass fracture ripple neon pendulum.
+### 4. Sci-Fi Log Entry (Good for game design/atmosphere)
+> *Cycle 441.9:* Radiation buffers holding at 42%. Sub-light telemetry detected anomalous pulse signatures echoing from the outer nebula rim. Navigation reports the primary drive coil is humming in B-flat again, despite three sequential reboots. Recommending engineering bypass the secondary cooling manifold before our orbital decay curve crosses the perimeter fence.
 
 ---
 
-*If you need something specific—like a specific word count, JSON data, dialogue, or a certain tone—let me know!*
+### 5. Classic *Lorem Ipsum* (Standard placeholder)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+***
+
+*If you need a specific type (e.g., longer, pure gibberish, code snippets, or a specific word count), just let me know!*
