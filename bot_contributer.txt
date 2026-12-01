@@ -1,28 +1,34 @@
-Here are a few different styles of random text depending on what you need them for:
-
-### 1. Classic Placeholder (Lorem Ipsum)
-> "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+Here are a few different styles of random text, depending on what you need them for:
 
 ---
 
-### 2. Creative / Narrative
-> "The antique clock on the mantelpiece ticked backward for exactly three seconds, but no one in the room noticed. Outside, a light drizzle turned the pavement into a dark mirror reflecting flickering streetlights. A stray black cat paused beneath an awning, flicked its ears toward the distant rumble of thunder, and vanished into the shadows of the alley."
+### 1. Natural / Descriptive (Great for design mockups & placeholder text)
+> The morning mist hung low over the valley, blurring the edges of the pine trees until they looked like smudged charcoal on damp paper. Down by the creek, the water tumbled over smooth river stones with a steady, quiet rush that made the rest of the world feel paused. A rusty bicycle leaned against an old wooden fence post, its front wheel gently spinning in the cold breeze.
 
 ---
 
-### 3. Sci-Fi / Tech-Babble
-> "Warning: Orbital telemetry indicates an unexpected energy spike in Sector 9. Rerouting auxiliary coolant to the primary flux conduits now. If the quantum stabilization field drops below 14%, initiate immediate subspace decoupling. Stand by for automated diagnostic reboot."
+### 2. Absurd / Surreal (Truly "random" and humorous)
+> The teacup demanded an apology from Tuesday afternoon. Not because the Earl Grey had gone cold, but because the curtains had suddenly decided to hum jazz in a minor key. Somewhere across town, an octopus was attempting to file its taxes using an antique typewriter made entirely of frozen waffles, while the concept of gravity took a twenty-minute coffee break.
 
 ---
 
-### 4. Absurd / Surreal (Truly Random)
-> "Purple teacups negotiate treaties on the surface of the moon using origami cranes as currency. If the toaster demands your Wi-Fi password, remind it that Tuesday was replaced by a small cloud of lavender scent. Remember to fold your shadows neatly before going to sleep."
+### 3. Sci-Fi / Technical Jargon (Good for games or tech mockups)
+> Sub-relay Node 7 reported an unmapped frequency drift across the primary quantum buffer. Before the local firewall could initiate a cold purge, three corrupted telemetry packets bypassed the secondary heat sinks. If core processing values drop below 14.2 gigahertz, the orbital stabilizer will automatically switch to auxiliary battery reserve.
 
 ---
 
-### 5. Casual / Everyday
-> "Did anyone remember to pick up the keys from the kitchen counter? We’re already running fifteen minutes late, and traffic near the bridge is always awful at this hour. If we miss the reservation, we might as well just grab tacos on the way back."
+### 4. Whimsical / Story Fragment
+> In the shop of mislaid things, the top shelf was reserved for the smell of autumn rain from 1988, kept sealed inside heavy green jars. Old Mr. Finch didn’t care much for money; he preferred to trade in forgotten street names, pocket lint with sentimental value, and the exact second a person realizes they are about to sneeze.
 
 ---
 
-*If you need a specific type (e.g., a specific word count, dummy data, fake product reviews, code-like text), let me know!*
+### 5. Short Sentence Bursts (For UI testing, tags, or alerts)
+* Velvet compass pointing south-by-southwest.
+* The elevator forgot which floor it was born on.
+* Lemon peel floating in zero gravity.
+* Please do not feed the algorithms after midnight.
+* Neon shadows across an empty parquet floor.
+
+---
+
+*If you need a specific length (e.g., 500 words), standard **Lorem Ipsum** (Latin), or a specific genre, just let me know!*
