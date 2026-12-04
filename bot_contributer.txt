@@ -1,36 +1,23 @@
-Here are several types of random text depending on what you need:
+Here are a few different types of random text, depending on what you need them for:
 
----
+### 1. Creative / Story-like
+The neon sign buzzed softly in the damp evening air, casting a jittery pink glow across the wet pavement. Inside the antique shop, dozens of clocks ticked out of sync, creating a chaotic heartbeat of forgotten hours. Clara adjusted her glasses, peering closely at a tarnished brass compass that pointed stubbornly toward the southeast, regardless of how she rotated it. 
 
-### 1. Coherent Random Paragraph (Creative / Story)
-The copper kettle began to whistle just as the first drops of rain tapped against the attic window. Marcus didn’t look up from his notebook; he was too busy trying to decipher a map drawn entirely in blue ink and faded pencil. Somewhere in the garden below, a wind chime clattered against an apple tree, producing a hollow, metallic ring that sounded almost deliberate. He turned the page, only to find that the next three sheets had been glued together with beeswax.
+### 2. Standard Placeholder (Lorem Ipsum)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
----
+### 3. Quirky / Stream of Consciousness
+Have you ever tried explaining the concept of a sandwich to an alien? It sounds easy until you realize you are describing baked grain powder acting as cushions for sliced vegetables and cold cuts. Then you have to explain why adding soup makes it a combo, and the whole conversation falls apart. Anyway, I think I left my keys in the refrigerator again.
 
-### 2. Random Descriptive Paragraph (Everyday / Modern)
-Morning sunlight cut through the dusty blinds, slicing the kitchen table into neat strips of bright white and deep shadow. An untouched mug of black coffee sat beside an open laptop, the screen slowly dimming toward sleep mode. Outside, the familiar low rumble of the municipal street sweeper made the floorboards vibrate just enough to rattle an empty glass jar on the windowsill.
+### 4. Sci-Fi / Technical Jargon
+Telemetry sync complete. Orbital resonance achieved at 4,200 kilometers above the atmosphere. Sensors indicate trace amounts of localized radiation near the northern polar ice sheet, though the atmospheric scrubbers remain well within green thresholds. Re-routing secondary power grids to the navigation console before descent initiation.
 
----
+### 5. Short Random Sentences (Good for testing)
+* The tea kettle whistled a tune it had definitely never heard before.
+* Gravity always felt slightly optional on Tuesday mornings.
+* A single blue umbrella sat abandoned on the train platform.
+* She kept forty-two pennies in an old velvet pouch for good luck.
 
-### 3. Classic Placeholder (*Lorem Ipsum*)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+***
 
----
-
-### 4. Five Unrelated Random Sentences
-1. The blue bicycle had a flat rear tire and a basket full of dried pinecones.
-2. Nobody expected the elevator music to switch abruptly to heavy bass.
-3. She folded the receipt into a tiny paper crane and left it next to the tip.
-4. Glaciers move slowly, but so does customer support on a holiday weekend.
-5. He kept an antique brass compass in his pocket, though it always pointed southwest.
-
----
-
-### 5. Pure Random Strings (For Data/Testing)
-* **Words:** `velvet horizon thunder sparrow eclipse marble flicker orbit`
-* **Alphanumeric:** `8kF#2mQ9!vL0pZ@1wT4x`
-* **Gibberish:** `klora vindex trelum parstivo quantor belvix morun`
-
----
-
-*If you need a specific type (e.g., specific word count, technical tone, dialogue, or JSON/data format), let me know!*
+*If you need a specific type (e.g., 500 words of placeholder text, pure gibberish, code snippets, or a specific topic), let me know!*
