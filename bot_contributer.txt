@@ -1,20 +1,20 @@
-Here are a few different types of random text, depending on what you need it for:
+Here are a few different types of random text depending on what you need it for:
 
-### 1. Whimsical / Creative
-> The grandfather clock refused to tick on Tuesdays, preferring instead to whisper recipes for blueberry jam to passing house cats. Outside, the autumn rain tasted faintly of peppermint, and the streetlights flickered in rhythmic morse code, seemingly warning the pigeons about an upcoming diplomatic incident. 
+### 1. Creative / Narrative Paragraph
+The neon sign flickered across the puddle, painting the cracked pavement in shades of bruised purple and buzzing amber. Somewhere three floors up, an antique brass clock chimed seven times, though neither the fading twilight nor the long shadows agreed with the hour. Clara tucked her collar closer to her chin and watched the steam rise from the subway grate, wondering if the train she was waiting for had ever actually existed.
 
-### 2. Stream of Consciousness (Everyday Thoughts)
-> I am almost entirely certain I turned the kettle off, but there’s always that lingering 5% doubt that suggests my kitchen is currently enveloped in steam. Why did the cashier inspect the lime so suspiciously? It’s just citrus. Maybe I should finally buy that bookshelf, or at least start reading the books currently serving as a makeshift nightstand.
+### 2. Corporate Jargon / Business Mockup
+Moving into next quarter, our primary focus must be leveraging core competencies to drive cross-functional synergy. By pivoting toward an agile, customer-centric delivery framework, we can optimize bandwidth without compromising key performance indicators. Let’s circle back after tomorrow’s deep dive to ensure full alignment across all product verticals.
 
-### 3. Sci-Fi / Atmospheric
-> Sector 4 was flooded with neon-magenta condensation. Unit 74 tapped the rusted console, waiting for the decryption key to cycle through the orbital relay. *"Atmospheric scrubbers failing,"* the synthetic intercom droned, but nobody in the lower mezzanine looked up from their screens.
+### 3. Classic Placeholder (Lorem Ipsum)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
-### 4. Classic Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+### 4. Casual / Conversational
+Honestly, I didn’t think the bakery would sell out that fast, but by 9:00 AM the entire display case was empty. I ended up getting a plain blueberry muffin instead, which wasn’t bad, but it definitely wasn't the cinnamon roll I was craving. Remind me to set an alarm earlier next Saturday so we don’t miss the morning batch again.
 
-### 5. Pure Gibberish / Random Characters
-> `xk9#vL--qomP12! || flurr-gok-7729 :: [delta_null] ..? wxbvv-01-Alpha`
+### 5. Pure Gibberish (Nonsense Words)
+Vorp plink zedular blint, querx foonly crable-tock. Skrilla ventom quixotic blander, fozzle dray winklet sparn. Nimbly trax plivoting grobble, unstern vellicate zorbing plash.
 
 ---
 
-*Need a specific word count, style, or language? Let me know and I can generate more!*
+*If you need a specific type (e.g., exactly 500 words, technical documentation, fake user reviews, or code/JSON), let me know!*
