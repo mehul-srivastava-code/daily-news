@@ -1,31 +1,20 @@
-Here are a few different types of random texts, depending on what you need them for:
+Here are a few different types of random text, depending on what you need them for:
 
-### 1. Creative / Story Snippet (Natural English)
-> The clock tower struck thirteen just as the bakery cat decided to leap off the canvas awning. Rain-slicked cobblestones mirrored the humming neon sign of an all-night laundromat down the street. Inside, a solitary traveler stirred cold coffee with a wooden tongue depressor, watching the dryer tumble a single red sneaker over and over. Outside, the autumn wind whispered through empty alleyways, sweeping dry leaves into small, amber cyclones.
+### 1. Creative / Story Snippet
+> The clockmaker blinked twice, setting his tweezers aside. The sparrow on the workbench tilted its head, dropped a tiny, iridescent brass key onto the cedar shavings, and softly fluttered away. On the wall behind him, three dozen grandfather clocks chimed precisely at midnight, but the sky outside remained stubbornly bathed in the orange glow of a midday sun.
 
----
+### 2. Standard Placeholder (Lorem Ipsum)
+> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.*
 
-### 2. Quirky & Absurd (Stream of Consciousness)
-> Cacti rarely wear monocles, which is precisely why the Tuesday parade was such a minor scandal. The soup demanded an official apology, but the microwave remained stubbornly silent, humming in B-flat. If you ever happen to find an antique pocket watch packed entirely with orange marmalade, make sure to wind it counter-clockwise, and only while standing on a freshly vacuumed rug.
+### 3. Sci-Fi / Tech Jargon
+> System diagnostic complete: Sub-orbital telemetry indicates a 14% variance across the secondary magnetic dampeners. Overriding the neural relay will stabilize the plasma manifold, but localized quantum flux remains unpredictable. Recommend cycling auxiliary power before the atmospheric jump sequence initiates.
 
----
+### 4. Descriptive / Atmosphere
+> Rain painted the bus window in blurred streaks, melting the city’s red brake lights into long, glowing ribbons. A cold draft slipped through the seal, smelling faintly of roasted coffee beans and damp asphalt. In the back row, a forgotten umbrella rolled gently across the rubber floor with every sharp turn.
 
-### 3. Sci-Fi / Tech-Jargon (Procedural)
-> Sub-orbital relay 09 reported a 3.4% telemetry drift along the outer perimeter of Sector G. Secondary coolant manifolds have stabilized at 44 Kelvin following the routine purge cycle. All engineering personnel are advised to recalibrate quantum arrays before the solar transit event scheduled for 0400 hours. Encryption key rotators remain active.
-
----
-
-### 4. Classic Placeholder (Lorem Ipsum)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-
----
-
-### 5. Short Random Sentences (Quick Copy)
-* A velvet armchair sat completely undisturbed in the middle of the dry lakebed.
-* Do not forget to water the plastic ferns behind the reception desk.
-* The elevator had only two buttons: "Elsewhere" and "Return."
-* He packed a suitcase containing three dictionaries, a flashlight, and an avocado.
+### 5. Completely Absurd / Random Word Salad
+> Electric pineapples danced across the velvet rooftop while the tea kettle hummed an antique jazz ballad. Nobody remembered why the clouds had turned plaid, but the postal pigeons refused to deliver any more letters containing silent vowels. Gravity took a brief coffee break at approximately 3:15 PM.
 
 ***
 
-*If you need a specific type of text (e.g., word count, specific tone, coding mock-data), let me know!*
+*If you need a specific type (e.g., a specific length, tone, single words, or code formats like JSON), let me know!*
