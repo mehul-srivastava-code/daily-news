@@ -1,23 +1,31 @@
-Here are several different types of random text, depending on what you need them for:
+Here are a few different types of random texts, depending on what you need them for:
 
-### 1. Creative / Atmospheric Fiction
-> The rusted gate swung open with a slow, metallic shriek that startled the crows from the hedge. Beyond the overgrown courtyard, ancient willow trees swept the damp grass, their leaves catching the pale glow of a half-submerged neon moon. Maya checked her wristwatch out of habit; the hands had frozen at 4:18 three weeks ago, yet she still couldn’t bring herself to take it off. 
+### 1. Creative / Story Snippet (Natural English)
+> The clock tower struck thirteen just as the bakery cat decided to leap off the canvas awning. Rain-slicked cobblestones mirrored the humming neon sign of an all-night laundromat down the street. Inside, a solitary traveler stirred cold coffee with a wooden tongue depressor, watching the dryer tumble a single red sneaker over and over. Outside, the autumn wind whispered through empty alleyways, sweeping dry leaves into small, amber cyclones.
 
-### 2. Quirky & Absurd
-> Somewhere between the third cup of peppermint tea and the realization that pigeons operate entirely on unearned confidence, the clock chimed backwards. A yellow umbrella doesn't necessarily mean it’s going to rain; sometimes it just means someone likes the color of breakfast yolks. Remember: always rotate the potted fern twenty degrees to the left before midnight, or the Wi-Fi might get dizzy.
+---
 
-### 3. Sci-Fi / Tech Babble
-> Critical alert: The auxiliary hyper-threading subsystem failed to stabilize during quantum re-indexing. Telemetry indicates an unhandled buffer leak across sector 0x7FA. Technicians must decouple the secondary plasma relays and isolate the neural logic board prior to rebooting the core manifold. Failure to do so may result in localized subspace decoherence.
+### 2. Quirky & Absurd (Stream of Consciousness)
+> Cacti rarely wear monocles, which is precisely why the Tuesday parade was such a minor scandal. The soup demanded an official apology, but the microwave remained stubbornly silent, humming in B-flat. If you ever happen to find an antique pocket watch packed entirely with orange marmalade, make sure to wind it counter-clockwise, and only while standing on a freshly vacuumed rug.
 
-### 4. Classic Placeholder (*Lorem Ipsum*)
+---
+
+### 3. Sci-Fi / Tech-Jargon (Procedural)
+> Sub-orbital relay 09 reported a 3.4% telemetry drift along the outer perimeter of Sector G. Secondary coolant manifolds have stabilized at 44 Kelvin following the routine purge cycle. All engineering personnel are advised to recalibrate quantum arrays before the solar transit event scheduled for 0400 hours. Encryption key rotators remain active.
+
+---
+
+### 4. Classic Placeholder (Lorem Ipsum)
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
-### 5. Short Random One-Liners (Great for UI Testing)
-* The velvet armchair smelled faintly of dried lavender and old paperback mysteries.
-* A single magpie sat atop the traffic light, waiting for the green arrow.
-* Parallel universes are just drafts the author forgot to delete.
-* He kept eighty-four identical pencils in a wooden box labeled "Important Spoons."
+---
+
+### 5. Short Random Sentences (Quick Copy)
+* A velvet armchair sat completely undisturbed in the middle of the dry lakebed.
+* Do not forget to water the plastic ferns behind the reception desk.
+* The elevator had only two buttons: "Elsewhere" and "Return."
+* He packed a suitcase containing three dictionaries, a flashlight, and an avocado.
 
 ***
 
-*Need a specific length, tone, or word count? Just let me know what you're using it for!*
+*If you need a specific type of text (e.g., word count, specific tone, coding mock-data), let me know!*
