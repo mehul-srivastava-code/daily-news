@@ -1,20 +1,20 @@
-Here are a few different types of random text, depending on what you need them for:
+Here are a few different types of random text, depending on what you need it for:
 
-### 1. Creative / Story Snippet
-> The clockmaker blinked twice, setting his tweezers aside. The sparrow on the workbench tilted its head, dropped a tiny, iridescent brass key onto the cedar shavings, and softly fluttered away. On the wall behind him, three dozen grandfather clocks chimed precisely at midnight, but the sky outside remained stubbornly bathed in the orange glow of a midday sun.
+### 1. Whimsical / Creative
+> The grandfather clock refused to tick on Tuesdays, preferring instead to whisper recipes for blueberry jam to passing house cats. Outside, the autumn rain tasted faintly of peppermint, and the streetlights flickered in rhythmic morse code, seemingly warning the pigeons about an upcoming diplomatic incident. 
 
-### 2. Standard Placeholder (Lorem Ipsum)
-> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.*
+### 2. Stream of Consciousness (Everyday Thoughts)
+> I am almost entirely certain I turned the kettle off, but there’s always that lingering 5% doubt that suggests my kitchen is currently enveloped in steam. Why did the cashier inspect the lime so suspiciously? It’s just citrus. Maybe I should finally buy that bookshelf, or at least start reading the books currently serving as a makeshift nightstand.
 
-### 3. Sci-Fi / Tech Jargon
-> System diagnostic complete: Sub-orbital telemetry indicates a 14% variance across the secondary magnetic dampeners. Overriding the neural relay will stabilize the plasma manifold, but localized quantum flux remains unpredictable. Recommend cycling auxiliary power before the atmospheric jump sequence initiates.
+### 3. Sci-Fi / Atmospheric
+> Sector 4 was flooded with neon-magenta condensation. Unit 74 tapped the rusted console, waiting for the decryption key to cycle through the orbital relay. *"Atmospheric scrubbers failing,"* the synthetic intercom droned, but nobody in the lower mezzanine looked up from their screens.
 
-### 4. Descriptive / Atmosphere
-> Rain painted the bus window in blurred streaks, melting the city’s red brake lights into long, glowing ribbons. A cold draft slipped through the seal, smelling faintly of roasted coffee beans and damp asphalt. In the back row, a forgotten umbrella rolled gently across the rubber floor with every sharp turn.
+### 4. Classic Placeholder (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
 
-### 5. Completely Absurd / Random Word Salad
-> Electric pineapples danced across the velvet rooftop while the tea kettle hummed an antique jazz ballad. Nobody remembered why the clouds had turned plaid, but the postal pigeons refused to deliver any more letters containing silent vowels. Gravity took a brief coffee break at approximately 3:15 PM.
+### 5. Pure Gibberish / Random Characters
+> `xk9#vL--qomP12! || flurr-gok-7729 :: [delta_null] ..? wxbvv-01-Alpha`
 
-***
+---
 
-*If you need a specific type (e.g., a specific length, tone, single words, or code formats like JSON), let me know!*
+*Need a specific word count, style, or language? Let me know and I can generate more!*
