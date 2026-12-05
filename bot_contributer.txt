@@ -1,20 +1,23 @@
-Here are a few different types of random text depending on what you need it for:
+Here are a few different styles of random text, depending on what you need:
 
-### 1. Creative / Narrative Paragraph
-The neon sign flickered across the puddle, painting the cracked pavement in shades of bruised purple and buzzing amber. Somewhere three floors up, an antique brass clock chimed seven times, though neither the fading twilight nor the long shadows agreed with the hour. Clara tucked her collar closer to her chin and watched the steam rise from the subway grate, wondering if the train she was waiting for had ever actually existed.
+### 1. Creative / Story Snippet
+> The clock struck thirteen, but the teacup refused to shatter. Somewhere up in the attic, a forgotten transistor radio began humming a waltz written for sea turtles. Marcus tied his boots, stepped outside into the neon fog, and wondered if the moon was running late, or if it had simply resigned.
 
-### 2. Corporate Jargon / Business Mockup
-Moving into next quarter, our primary focus must be leveraging core competencies to drive cross-functional synergy. By pivoting toward an agile, customer-centric delivery framework, we can optimize bandwidth without compromising key performance indicators. Let’s circle back after tomorrow’s deep dive to ensure full alignment across all product verticals.
+### 2. Conversational / Slice-of-Life
+> "I honestly thought she knew about the blue umbrella. If you leave it by the radiator, it smells like burnt caramel for three days. Anyway, just call me when you get near the station—and whatever you do, don't forget the sourdough bread this time."
 
-### 3. Classic Placeholder (Lorem Ipsum)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+### 3. Classic Placeholder (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate.
 
-### 4. Casual / Conversational
-Honestly, I didn’t think the bakery would sell out that fast, but by 9:00 AM the entire display case was empty. I ended up getting a plain blueberry muffin instead, which wasn’t bad, but it definitely wasn't the cinnamon roll I was craving. Remind me to set an alarm earlier next Saturday so we don’t miss the morning batch again.
+### 4. Tech / Pseudo-Corporate Jargon
+> To maximize cross-functional synergy, the platform leverages asynchronous telemetry within a distributed ledger architecture. When the edge-computing node experiences latency, automated fallback microservices dynamically recalibrate localized throughput without compromising user engagement paradigms.
 
-### 5. Pure Gibberish (Nonsense Words)
-Vorp plink zedular blint, querx foonly crable-tock. Skrilla ventom quixotic blander, fozzle dray winklet sparn. Nimbly trax plivoting grobble, unstern vellicate zorbing plash.
+### 5. Pure Absurdity / Surrealism
+> The purple dictionary filed for a mortgage on Tuesday. Meanwhile, two migratory clouds debated the thermal properties of lukewarm soup while balancing a rusty trombone on a fencepost. No one notified the turnip.
 
----
+***
 
-*If you need a specific type (e.g., exactly 500 words, technical documentation, fake user reviews, or code/JSON), let me know!*
+**Need something specific?** Let me know if you want:
+* A specific length (e.g., 500 words, one paragraph).
+* A specific format (markdown, JSON, CSV).
+* Completely random alphanumeric gibberish (passwords/strings).
