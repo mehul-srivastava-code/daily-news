@@ -1,23 +1,30 @@
-Here are a few different styles of random text, depending on what you need:
+Here are a few different styles of random text depending on what you need:
 
-### 1. Creative / Story Snippet
-> The clock struck thirteen, but the teacup refused to shatter. Somewhere up in the attic, a forgotten transistor radio began humming a waltz written for sea turtles. Marcus tied his boots, stepped outside into the neon fog, and wondered if the moon was running late, or if it had simply resigned.
+---
 
-### 2. Conversational / Slice-of-Life
-> "I honestly thought she knew about the blue umbrella. If you leave it by the radiator, it smells like burnt caramel for three days. Anyway, just call me when you get near the station—and whatever you do, don't forget the sourdough bread this time."
+### 1. Creative / Story-like
+> The grandfather clock chimed seven times, sending a low vibration through the worn wooden floorboards. Outside, the rain smelled faintly of old pennies and distant lightning. Down in the alley, a tabby cat wearing an oversized velvet collar leaped onto a rusted fire escape, startling two pigeons that had long since forgotten how to fly higher than the neon hotel sign. 
 
-### 3. Classic Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate.
+---
 
-### 4. Tech / Pseudo-Corporate Jargon
-> To maximize cross-functional synergy, the platform leverages asynchronous telemetry within a distributed ledger architecture. When the edge-computing node experiences latency, automated fallback microservices dynamically recalibrate localized throughput without compromising user engagement paradigms.
+### 2. Absurdist / Quirky
+> Never challenge a cephalopod to a thumb war on a Tuesday, especially if the tea kettle is already whistling in B-flat minor. The clouds had decided to look exclusively like toaster ovens today, which made the local meteorological society deeply uncomfortable. If the elevator asks for your favorite color, simply press the door-close button twice and pretend you speak fluent turnip.
 
-### 5. Pure Absurdity / Surrealism
-> The purple dictionary filed for a mortgage on Tuesday. Meanwhile, two migratory clouds debated the thermal properties of lukewarm soup while balancing a rusty trombone on a fencepost. No one notified the turnip.
+---
 
-***
+### 3. Sci-Fi / Techno-Babble
+> Warning: Calibration sequence 44-Delta has decoupled from the primary sub-manifold. Resonant flux across the tertiary dampening coils is currently exceeding baseline tolerances by 14.8%. All non-essential personnel are advised to secure magnetic equipment and ignore any anomalous geometric shadows forming in Corridor B.
 
-**Need something specific?** Let me know if you want:
-* A specific length (e.g., 500 words, one paragraph).
-* A specific format (markdown, JSON, CSV).
-* Completely random alphanumeric gibberish (passwords/strings).
+---
+
+### 4. Standard Placeholder (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+
+---
+
+### 5. Pure Gibberish
+> Fribble plonk zardox quibble-drab, norfimous clack-tickle splur. Vextor gimbly prundle, wazzup darmik zint! Bliffon cruntle flig, yorba torba quonx.
+
+---
+
+*If you need a specific type of text (e.g., a specific word count, business tone, fantasy lore, or code dummy data), let me know!*
