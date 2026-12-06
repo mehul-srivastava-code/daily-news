@@ -1,20 +1,32 @@
 Here are a few different types of random text, depending on what you need them for:
 
-### 1. Surreal & Narrative (Good for creative writing or inspiration)
-> The tea kettle began to whistle in a minor key, alerting the resident marmot that Tuesday had arrived two hours early. Outside, the streetlights flickered in an erratic rhythm, accidentally spelling out antique baking recipes in Morse code. Arthur adjusted his copper-rimmed spectacles, tucked the glowing compass into his vest pocket, and stepped out onto the cobblestones, entirely unprepared for the rain of dry lavender seeds.
+### 1. Creative / Whimsical Fiction
+The antique clock on the wall didn't tick; it hiccuped every seventeen minutes. Arthur adjusted his brass spectacles, carefully sliding another copper token into the mechanical badger on the counter. Outside, the rain smelled faintly of peppermint, a sure sign that the cloud distillery down by the harbor was leaking again. He sighed, pulled his velvet coat tight, and wondered if the Tuesday train would arrive before Thursday.
 
-### 2. Sci-Fi / Cyberpunk (Tech-heavy & atmospheric)
-> Sub-routine 409 bypassed the primary optical buffer, causing the neon signage across the alley to bleed into an unstable ultraviolet. Somewhere down on Level 3, an automated courier drone buzzed against a rusted vent, caught in a recursive navigation loop. It kept trying to deliver a parcel stamped *Urgent: December 2091* to an apartment that had been replaced by a ventilation turbine twenty years ago.
+---
 
-### 3. Classic Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+### 2. Sci-Fi / Cyberpunk Fluff
+Sub-orbital transit car 404 hummed with a low-frequency resonance that vibrated directly against Kira’s dental implants. Below the cracked viewport, Sector 9 flickered like a dying motherboard under miles of synthetic smog. She tapped the neural jack behind her ear, waiting for the encrypted telemetry burst to clear. A warning light flashed amber—the localized gravity dampeners were degrading, and the descent was about to get vertical.
 
-### 4. Dreamlike / Poetic
-> We measure silence by what interrupted it last: the drop of a brass coin, a sharp intake of breath, or the closing of an iron gate. But the silence in the greenhouse was older than that. It pooled between the broad ferns and the condensation on the glass, heavy with the scent of wet soil and forgotten afternoons.
+---
 
-### 5. Abstract / Pure Nonsense
-> Velvet calculators drifted past the geometric thunderstorm. An origami zebra offered unsolicited advice regarding planetary gravity, while seven translucent wristwatches dissolved into the living room rug. Nobody questioned the floating teacup, mostly because it maintained a very polite demeanor.
+### 3. Absurd / Stream of Consciousness
+Blueprints for an invisible kite are surprisingly heavy on a Tuesday morning. If you ask the office toaster about modern macroeconomics, it will usually burn the sourdough out of sheer spite. Somewhere between the bottom shelf of the linen closet and the shadow of a saxophone, the concept of diagonal walking was invented, completely ignored, and quietly filed away under "Miscellaneous Mammals."
+
+---
+
+### 4. Standard Placeholder (Lorem Ipsum)
+*Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.*
+
+---
+
+### 5. Five Completely Random Sentences
+1. The stray cat sat on the mailbox as if waiting for a postcard from an old friend.
+2. Never trust an elevator that plays polka music when going down.
+3. The kettle whistled a sharp C-minor before the handle completely fell off.
+4. She collected miniature glass bottles filled with nothing but high-altitude air.
+5. Phosphorescent mushrooms make terrible reading lights, but they are remarkably polite.
 
 ***
 
-*If you need a specific type (e.g., formal business text, fake social media posts, dialogue, or longer placeholder paragraphs), let me know!*
+*If you need a specific type of text (e.g., technical jargon, dialogue, a specific word count, or text for testing software), let me know!*
