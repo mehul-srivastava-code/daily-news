@@ -1,20 +1,20 @@
-Here are a few different types of random text, depending on what you need them for:
+Here are a few different styles of random text, depending on what you need it for:
 
-### 1. Creative / Surreal Fiction (Good for reading or prompts)
-> The clock tower ticked backward on Tuesdays, a fact known only to the crows and an elderly shoemaker named Arthur. He stirred his tea with a rusted skeleton key, watching the fog roll across the cobblestones like spilled milk. Somewhere across the harbor, a brass horn sounded—a low, mournful note that caused the streetlamps to flicker and hum.
+### 1. Creative & Atmospheric (Good for writing prompts)
+> The grandfather clock in the hallway chimed fourteen times, disturbing a cluster of paper cranes suspended from the ceiling. Outside, the rain smelled faintly of burnt toast and cedar wood. Arthur adjusted his velvet collar, wondering if the neon streetlamp across the street had just winked at him, or if four days without proper sleep was finally rewriting his reality. A stray cat walked along the brick wall, carrying a silver key in its jaws.
 
-### 2. Sci-Fi / Cyberpunk
-> Sector 9 smelled of ozone, burnt wiring, and synthetic rain. Jax adjusted his optical implant, the green HUD overlay blinking rapidly as it recalibrated against the neon glare of the noodle stalls below. "The data drive is corrupted," a voice hissed through his comm-link. "You have three minutes before the automated security sweeps the alley."
+### 2. Quirky & Absurd (Stream of consciousness)
+> Eleven socks went into the dryer, but a slightly rusted trombone came out. Velocity only matters when the marmalade refuses to cooperate with gravity. If you listen closely to the hum of the office refrigerator, it’s clearly practicing a blues riff in B-flat minor. Don’t forget to water the microwave before Thursday, or the Wi-Fi signals will turn green again.
 
-### 3. Stream of Consciousness (Everyday / Casual)
-> Did I actually lock the back door, or did I just think about locking it while staring at the refrigerator? It’s fine. Everything is fine. Unless a raccoon learns how doorknobs work, in which case, he deserves whatever leftovers he finds in the vegetable crisper. If I buy another plant this week, I'm going to have to start charging them rent for oxygen production.
+### 3. Modern Placeholder (Alternative to standard *Lorem Ipsum*)
+> Beneath the damp concrete overpass, soft purple moss absorbed the sound of distant traffic. A single bicycle wheel spun quietly in the breeze, tethered to an empty post. We waited for the signal to change, but the timer simply counted backward into negative numbers. Check your coat pocket—there is an old ticket for a train that left yesterday.
 
-### 4. Classic Placeholder (Standard *Lorem Ipsum*)
+### 4. Classic Placeholder (*Lorem Ipsum*)
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-
-### 5. Playful Nonsense
-> The velvet sprocket spun quietly against the marmalade horizon. Three perpendicular penguins held a serious debate regarding the exact weight of a whisper, occasionally pausing to check their pocket watches for the tide. "Never calibrate the teacup during a meteor shower," whispered the captain, vanishing into a cloud of peppermint smoke.
 
 ***
 
-*If you need a specific type (e.g., a specific word count, technical jargon, fantasy, or purely randomized characters/passwords), let me know!*
+**Need something specific?** Let me know if you need:
+* A specific word count
+* Text about a particular topic
+* Completely scrambled letters/gibberish (e.g., `xk9#d Lq!0z`)
