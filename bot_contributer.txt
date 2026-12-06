@@ -1,30 +1,24 @@
-Here are a few different styles of random text depending on what you need:
+Here are a few different types of random text, depending on what you need them for:
 
----
+### 1. Creative / Story Paragraph
+> The copper kettle hummed softly against the iron stove as rain tapped a steady rhythm on the tin roof. Outside, the neon sign of the late-night diner flickered, casting long, bruised-purple shadows across the wet pavement. In the distance, a lonely train horn groaned through the mist, heading toward cities whose names had already faded from the map.
 
-### 1. Creative / Story-like
-> The grandfather clock chimed seven times, sending a low vibration through the worn wooden floorboards. Outside, the rain smelled faintly of old pennies and distant lightning. Down in the alley, a tabby cat wearing an oversized velvet collar leaped onto a rusted fire escape, startling two pigeons that had long since forgotten how to fly higher than the neon hotel sign. 
+### 2. Random Standalone Sentences
+* The antique grandfather clock chimed thirteen times before falling completely silent.
+* Why do penguins always look like they’re running late for an important business meeting?
+* She carefully folded the map, unaware that the island had vanished an hour ago.
+* A single yellow sunflower had managed to split right through the highway asphalt.
+* If you listen closely to a seashell, you’re mostly just eavesdropping on the room's acoustics.
 
----
+### 3. Sci-Fi / Tech Flavor
+> Sub-orbital relay 44 reported a minor flux in the primary gravimetric dampeners. While the automated maintenance drone recalibrated the quantum telemetry arrays, the station’s artificial intelligence quietly hummed a melody that hadn't been heard on Earth in over three centuries.
 
-### 2. Absurdist / Quirky
-> Never challenge a cephalopod to a thumb war on a Tuesday, especially if the tea kettle is already whistling in B-flat minor. The clouds had decided to look exclusively like toaster ovens today, which made the local meteorological society deeply uncomfortable. If the elevator asks for your favorite color, simply press the door-close button twice and pretend you speak fluent turnip.
+### 4. Surreal / Nonsense
+> Velvet clouds tasted distinctly of toasted marshmallows, which made the flying turtles quite confused about their lunch schedules. Always remember to butter the calendar on Thursdays, or the clocks might start running diagonally again.
 
----
+### 5. Classic Placeholder (Lorem Ipsum)
+> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.*
 
-### 3. Sci-Fi / Techno-Babble
-> Warning: Calibration sequence 44-Delta has decoupled from the primary sub-manifold. Resonant flux across the tertiary dampening coils is currently exceeding baseline tolerances by 14.8%. All non-essential personnel are advised to secure magnetic equipment and ignore any anomalous geometric shadows forming in Corridor B.
+***
 
----
-
-### 4. Standard Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
-
----
-
-### 5. Pure Gibberish
-> Fribble plonk zardox quibble-drab, norfimous clack-tickle splur. Vextor gimbly prundle, wazzup darmik zint! Bliffon cruntle flig, yorba torba quonx.
-
----
-
-*If you need a specific type of text (e.g., a specific word count, business tone, fantasy lore, or code dummy data), let me know!*
+*If you need a specific type of text (e.g., a specific word count, technical jargon, dialog, or formatted data like JSON/CSV), let me know!*
