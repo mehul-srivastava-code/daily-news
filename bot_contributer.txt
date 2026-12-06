@@ -1,24 +1,20 @@
 Here are a few different types of random text, depending on what you need them for:
 
-### 1. Creative / Story Paragraph
-> The copper kettle hummed softly against the iron stove as rain tapped a steady rhythm on the tin roof. Outside, the neon sign of the late-night diner flickered, casting long, bruised-purple shadows across the wet pavement. In the distance, a lonely train horn groaned through the mist, heading toward cities whose names had already faded from the map.
+### 1. Surreal & Narrative (Good for creative writing or inspiration)
+> The tea kettle began to whistle in a minor key, alerting the resident marmot that Tuesday had arrived two hours early. Outside, the streetlights flickered in an erratic rhythm, accidentally spelling out antique baking recipes in Morse code. Arthur adjusted his copper-rimmed spectacles, tucked the glowing compass into his vest pocket, and stepped out onto the cobblestones, entirely unprepared for the rain of dry lavender seeds.
 
-### 2. Random Standalone Sentences
-* The antique grandfather clock chimed thirteen times before falling completely silent.
-* Why do penguins always look like they’re running late for an important business meeting?
-* She carefully folded the map, unaware that the island had vanished an hour ago.
-* A single yellow sunflower had managed to split right through the highway asphalt.
-* If you listen closely to a seashell, you’re mostly just eavesdropping on the room's acoustics.
+### 2. Sci-Fi / Cyberpunk (Tech-heavy & atmospheric)
+> Sub-routine 409 bypassed the primary optical buffer, causing the neon signage across the alley to bleed into an unstable ultraviolet. Somewhere down on Level 3, an automated courier drone buzzed against a rusted vent, caught in a recursive navigation loop. It kept trying to deliver a parcel stamped *Urgent: December 2091* to an apartment that had been replaced by a ventilation turbine twenty years ago.
 
-### 3. Sci-Fi / Tech Flavor
-> Sub-orbital relay 44 reported a minor flux in the primary gravimetric dampeners. While the automated maintenance drone recalibrated the quantum telemetry arrays, the station’s artificial intelligence quietly hummed a melody that hadn't been heard on Earth in over three centuries.
+### 3. Classic Placeholder (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
-### 4. Surreal / Nonsense
-> Velvet clouds tasted distinctly of toasted marshmallows, which made the flying turtles quite confused about their lunch schedules. Always remember to butter the calendar on Thursdays, or the clocks might start running diagonally again.
+### 4. Dreamlike / Poetic
+> We measure silence by what interrupted it last: the drop of a brass coin, a sharp intake of breath, or the closing of an iron gate. But the silence in the greenhouse was older than that. It pooled between the broad ferns and the condensation on the glass, heavy with the scent of wet soil and forgotten afternoons.
 
-### 5. Classic Placeholder (Lorem Ipsum)
-> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.*
+### 5. Abstract / Pure Nonsense
+> Velvet calculators drifted past the geometric thunderstorm. An origami zebra offered unsolicited advice regarding planetary gravity, while seven translucent wristwatches dissolved into the living room rug. Nobody questioned the floating teacup, mostly because it maintained a very polite demeanor.
 
 ***
 
-*If you need a specific type of text (e.g., a specific word count, technical jargon, dialog, or formatted data like JSON/CSV), let me know!*
+*If you need a specific type (e.g., formal business text, fake social media posts, dialogue, or longer placeholder paragraphs), let me know!*
