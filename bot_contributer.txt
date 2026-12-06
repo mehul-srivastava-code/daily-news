@@ -1,33 +1,20 @@
-Here are a few different types of random text, depending on what you need:
+Here are a few different types of random text, depending on what you need them for:
 
----
+### 1. Creative / Surreal Fiction (Good for reading or prompts)
+> The clock tower ticked backward on Tuesdays, a fact known only to the crows and an elderly shoemaker named Arthur. He stirred his tea with a rusted skeleton key, watching the fog roll across the cobblestones like spilled milk. Somewhere across the harbor, a brass horn sounded—a low, mournful note that caused the streetlamps to flicker and hum.
 
-### 1. Readable Filler Text (English Alternative to Lorem Ipsum)
-> The quiet hum of the old radio filled the workshop, mingling with the scent of cedar shavings and drying paint. On the workbench lay a disassembled pocket watch, its brass gears gleaming faintly under the adjustable lamp. Outside, the rain tapped steadily against the windowpane, blurring the streetlights into soft, golden halos. No one was in a rush tonight; the only deadline was the dawn.
+### 2. Sci-Fi / Cyberpunk
+> Sector 9 smelled of ozone, burnt wiring, and synthetic rain. Jax adjusted his optical implant, the green HUD overlay blinking rapidly as it recalibrated against the neon glare of the noodle stalls below. "The data drive is corrupted," a voice hissed through his comm-link. "You have three minutes before the automated security sweeps the alley."
 
----
+### 3. Stream of Consciousness (Everyday / Casual)
+> Did I actually lock the back door, or did I just think about locking it while staring at the refrigerator? It’s fine. Everything is fine. Unless a raccoon learns how doorknobs work, in which case, he deserves whatever leftovers he finds in the vegetable crisper. If I buy another plant this week, I'm going to have to start charging them rent for oxygen production.
 
-### 2. Creative / Sci-Fi Snippet
-> Orbit Station 9 had forgotten the smell of rain centuries ago. Here, the air tasted of recycled nitrogen and ionized copper. Kael leaned against the reinforced viewport, watching the blue crescent of an unfamiliar gas giant slowly eclipse the distant sun. His comm-link chirped with a static-heavy notification: *Unidentified signature detected in Cargo Bay Delta.*
+### 4. Classic Placeholder (Standard *Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
----
+### 5. Playful Nonsense
+> The velvet sprocket spun quietly against the marmalade horizon. Three perpendicular penguins held a serious debate regarding the exact weight of a whisper, occasionally pausing to check their pocket watches for the tide. "Never calibrate the teacup during a meteor shower," whispered the captain, vanishing into a cloud of peppermint smoke.
 
-### 3. Abstract / Stream of Consciousness
-> Velvet static over indigo glass, clockwork shadows stretching past the edge of the carpet. A teaspoon balances on a teacup rim while three distinct trains depart in opposite directions. The calendar forgot Tuesday; nobody noticed until the streetlamps blinked twice and turned neon green.
+***
 
----
-
-### 4. Classic *Lorem Ipsum* (Standard Placeholder)
-> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.*
-
----
-
-### 5. Casual Dialogue / Chat
-> **Alex:** "Did you check the mail yet?"  
-> **Sam:** "Yeah, just flyers and an envelope addressed to someone who lived here in 2014."  
-> **Alex:** "Classic. Did the package show up at least?"  
-> **Sam:** "Tracking says 'out for delivery' since 8:00 AM, so... maybe by midnight."
-
----
-
-*Need something specific? (e.g., a specific genre, word count, character dialogue, or completely random word strings?)*
+*If you need a specific type (e.g., a specific word count, technical jargon, fantasy, or purely randomized characters/passwords), let me know!*
