@@ -1,20 +1,23 @@
-Here are a few different styles of random text, depending on what you need it for:
+Here are a few different styles of random text depending on what you need:
 
-### 1. Creative & Atmospheric (Good for writing prompts)
-> The grandfather clock in the hallway chimed fourteen times, disturbing a cluster of paper cranes suspended from the ceiling. Outside, the rain smelled faintly of burnt toast and cedar wood. Arthur adjusted his velvet collar, wondering if the neon streetlamp across the street had just winked at him, or if four days without proper sleep was finally rewriting his reality. A stray cat walked along the brick wall, carrying a silver key in its jaws.
+### 1. Creative / Fiction Snippet
+> The clockmaker squinted through his brass magnifying loupe, listening closely. The gears weren’t ticking; they were humming a faint, melancholic tune. Outside, a sudden autumn gust scattered copper leaves across the cobblestones, and somewhere in the harbor, an unseen foghorn answered the rhythm of the clock.
 
-### 2. Quirky & Absurd (Stream of consciousness)
-> Eleven socks went into the dryer, but a slightly rusted trombone came out. Velocity only matters when the marmalade refuses to cooperate with gravity. If you listen closely to the hum of the office refrigerator, it’s clearly practicing a blues riff in B-flat minor. Don’t forget to water the microwave before Thursday, or the Wi-Fi signals will turn green again.
+### 2. Natural English Placeholder (Better than *Lorem Ipsum*)
+> Sunlight filtered through the dense canopy, casting moving shadows across the worn stone pathway. A gentle breeze carried the distant, rhythmic crash of ocean waves against the cliffs. It was the sort of quiet afternoon where time seemed to slow down, leaving nothing to do except watch the clouds drift toward the horizon.
 
-### 3. Modern Placeholder (Alternative to standard *Lorem Ipsum*)
-> Beneath the damp concrete overpass, soft purple moss absorbed the sound of distant traffic. A single bicycle wheel spun quietly in the breeze, tethered to an empty post. We waited for the signal to change, but the timer simply counted backward into negative numbers. Check your coat pocket—there is an old ticket for a train that left yesterday.
+### 3. Sci-Fi / Cyberpunk Tech Jargon
+> Quantum diagnostic alert: Sub-routine 409 failed to synchronize with the orbital relay. Neural manifold integrity has dropped to 84%. Please reroute the auxiliary fiber-optic conduits before the atmospheric scrubbers enter safe-mode lockdown. Sector 12 will remain dark until further notice.
 
-### 4. Classic Placeholder (*Lorem Ipsum*)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+### 4. Surreal / Dream Logic
+> The purple teapot decided it was thoroughly tired of gravity, drifting casually toward the wooden ceiling rafters. Meanwhile, the striped wallpaper began quietly reciting recipes for invisible toast in ancient Greek. Nobody in the room objected, mainly because the armchairs were all sound asleep.
+
+### 5. Classic *Lorem Ipsum* (Design Filler)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.
 
 ***
 
-**Need something specific?** Let me know if you need:
-* A specific word count
-* Text about a particular topic
-* Completely scrambled letters/gibberish (e.g., `xk9#d Lq!0z`)
+**Need something specific?** Let me know if you want:
+* A specific word count (e.g., 500 words)
+* A specific theme (fantasy, business email, dialog, etc.)
+* Completely jumbled random words / nonsensical strings.
