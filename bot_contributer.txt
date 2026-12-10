@@ -1,23 +1,30 @@
-Here are a few different styles of random text depending on what you need:
+Here are a few different styles of random text, depending on what you need them for:
 
-### 1. Creative / Fiction Snippet
-> The clockmaker squinted through his brass magnifying loupe, listening closely. The gears weren’t ticking; they were humming a faint, melancholic tune. Outside, a sudden autumn gust scattered copper leaves across the cobblestones, and somewhere in the harbor, an unseen foghorn answered the rhythm of the clock.
+---
 
-### 2. Natural English Placeholder (Better than *Lorem Ipsum*)
-> Sunlight filtered through the dense canopy, casting moving shadows across the worn stone pathway. A gentle breeze carried the distant, rhythmic crash of ocean waves against the cliffs. It was the sort of quiet afternoon where time seemed to slow down, leaving nothing to do except watch the clouds drift toward the horizon.
+### 1. Classic Placeholder (Lorem Ipsum)
+> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.*
 
-### 3. Sci-Fi / Cyberpunk Tech Jargon
-> Quantum diagnostic alert: Sub-routine 409 failed to synchronize with the orbital relay. Neural manifold integrity has dropped to 84%. Please reroute the auxiliary fiber-optic conduits before the atmospheric scrubbers enter safe-mode lockdown. Sector 12 will remain dark until further notice.
+---
 
-### 4. Surreal / Dream Logic
-> The purple teapot decided it was thoroughly tired of gravity, drifting casually toward the wooden ceiling rafters. Meanwhile, the striped wallpaper began quietly reciting recipes for invisible toast in ancient Greek. Nobody in the room objected, mainly because the armchairs were all sound asleep.
+### 2. Narrative / Atmosphere
+> *The clock tower in the square struck twice, though everyone knew it was nearly five. Mist drifted between the cobblestones like spilled milk, clinging to the iron wheels of parked carts. Old Mr. Henderson adjusted his spectacles, wiped a layer of frost from the bakery window, and wondered for the third time that morning where all the sparrows had gone.*
 
-### 5. Classic *Lorem Ipsum* (Design Filler)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.
+---
 
-***
+### 3. Sci-Fi / Technical Fluff
+> *Sub-orbital telemetry stabilized at 94.2% following the secondary ignition sequence. Harmonic dampeners engaged across sectors 4 through 7, compensating for gravitational micro-shears. All personnel are advised to secure magnetic tethers until the atmospheric interface confirms ambient pressure normalization.*
 
-**Need something specific?** Let me know if you want:
-* A specific word count (e.g., 500 words)
-* A specific theme (fantasy, business email, dialog, etc.)
-* Completely jumbled random words / nonsensical strings.
+---
+
+### 4. Casual / Stream-of-Consciousness
+> *I forgot my umbrella again, which wouldn't be an issue if the sky hadn't turned the exact shade of bruised slate thirty seconds after leaving the station. Now I’m standing by a newspaper stand debating whether to run four blocks or just accept that my notebook is going to get soggy.*
+
+---
+
+### 5. Completely Random Word Salad
+> *Velvet horizon kettle whisper orbit flannel lantern crisp drifting echo mariner compass velvet rustle obsidian cadence pebble pendulum.*
+
+---
+
+If you need a specific type (e.g., specific word/character count, JSON mock data, dialogue, or a particular genre), let me know!
