@@ -1,30 +1,36 @@
-Here are a few different styles of random text, depending on what you need them for:
+Here are a few different types of random text, depending on what you need:
+
+### 1. Standard Placeholder Text (Lorem Ipsum)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 ---
 
-### 1. Classic Placeholder (Lorem Ipsum)
-> *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.*
+### 2. Natural Creative Paragraph
+> The brass clock on the mantle ticked three seconds behind reality, or so Julian liked to believe. Outside, the rain tapped an irregular rhythm against the greenhouse glass, blurring the neon streetlamps into streaks of amber and violet. He set down his mug, picked up the unmarked key, and wondered which of the seven locked drawers it belonged to.
 
 ---
 
-### 2. Narrative / Atmosphere
-> *The clock tower in the square struck twice, though everyone knew it was nearly five. Mist drifted between the cobblestones like spilled milk, clinging to the iron wheels of parked carts. Old Mr. Henderson adjusted his spectacles, wiped a layer of frost from the bakery window, and wondered for the third time that morning where all the sparrows had gone.*
+### 3. Random Conversational Dialogue
+> "Did you remember to turn off the oven?"  
+> "I haven't cooked in three days, Marcus."  
+> "Right, but hypothetically—is it off?"  
+> "Hypothetically, your worries exist in an alternate dimension."  
+> "Great. Now I'm worried about parallel universe fires."
 
 ---
 
-### 3. Sci-Fi / Technical Fluff
-> *Sub-orbital telemetry stabilized at 94.2% following the secondary ignition sequence. Harmonic dampeners engaged across sectors 4 through 7, compensating for gravitational micro-shears. All personnel are advised to secure magnetic tethers until the atmospheric interface confirms ambient pressure normalization.*
+### 4. Technical / UI Mockup Text
+> **Status:** 200 OK  
+> **Session ID:** `8f4c-921a-e7b0-44dc`  
+> *Notice:* User preferences have been successfully updated. Synced 4 modules across node cluster `us-east-04`. Total elapsed time: 142ms.
 
 ---
 
-### 4. Casual / Stream-of-Consciousness
-> *I forgot my umbrella again, which wouldn't be an issue if the sky hadn't turned the exact shade of bruised slate thirty seconds after leaving the station. Now I’m standing by a newspaper stand debating whether to run four blocks or just accept that my notebook is going to get soggy.*
+### 5. Random Alphanumeric Strings (Tokens / Passwords)
+* `k8#mP$9vL2!xQ`
+* `7bYx-49mN-w2Pz-81vQ`
+* `dGhpcyBpcyBub3QgcmVhbA==`
 
 ---
 
-### 5. Completely Random Word Salad
-> *Velvet horizon kettle whisper orbit flannel lantern crisp drifting echo mariner compass velvet rustle obsidian cadence pebble pendulum.*
-
----
-
-If you need a specific type (e.g., specific word/character count, JSON mock data, dialogue, or a particular genre), let me know!
+If you need a specific type (e.g., more paragraphs, technical dummy data, a specific word count, or text for web design), let me know!
