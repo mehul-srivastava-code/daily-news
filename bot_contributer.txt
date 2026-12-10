@@ -1,36 +1,20 @@
-Here are a few different types of random text, depending on what you need:
+Here are a few different styles of random text depending on what you need:
 
-### 1. Standard Placeholder Text (Lorem Ipsum)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### 1. Natural Placeholder Text (Alternative to *Lorem Ipsum*)
+> The morning fog clung tightly to the valley floor, refusing to burn away even as the clock drifted past noon. Down in the workshop, an old wooden table held blueprints pinned down by brass gears, forgotten coffee mugs, and dried lavender sprigs. Every few minutes, the grandfather clock in the hall gave a slow, resonant chime that seemed to make the floorboards vibrate just enough to notice.
 
----
+### 2. Surreal / Abstract Disconnected Sentences
+> A velvet teacup floated three inches above the gravel path. Geometry, meanwhile, forgot how to behave on Tuesdays. Underneath the neon sign of the closed bakery, seven paper cranes discussed the migration habits of northern clouds. A sudden gust of wind smelled distinctly of warm toast and copper wire.
 
-### 2. Natural Creative Paragraph
-> The brass clock on the mantle ticked three seconds behind reality, or so Julian liked to believe. Outside, the rain tapped an irregular rhythm against the greenhouse glass, blurring the neon streetlamps into streaks of amber and violet. He set down his mug, picked up the unmarked key, and wondered which of the seven locked drawers it belonged to.
+### 3. Sci-Fi / Pseudo-Technical Jargon
+> System core frequency stabilized at 98.4% nominal bandwidth. Sub-relay three reported an unexpected quantum polarity drift within the cooling manifold. Automated fail-safes routed the telemetry packet through secondary optical bus lines, awaiting manual clearance from the orbital array supervisor.
 
----
-
-### 3. Random Conversational Dialogue
-> "Did you remember to turn off the oven?"  
-> "I haven't cooked in three days, Marcus."  
-> "Right, but hypothetically—is it off?"  
-> "Hypothetically, your worries exist in an alternate dimension."  
-> "Great. Now I'm worried about parallel universe fires."
+### 4. Standard Dummy Text (*Lorem Ipsum*)
+> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 
 ---
 
-### 4. Technical / UI Mockup Text
-> **Status:** 200 OK  
-> **Session ID:** `8f4c-921a-e7b0-44dc`  
-> *Notice:* User preferences have been successfully updated. Synced 4 modules across node cluster `us-east-04`. Total elapsed time: 142ms.
-
----
-
-### 5. Random Alphanumeric Strings (Tokens / Passwords)
-* `k8#mP$9vL2!xQ`
-* `7bYx-49mN-w2Pz-81vQ`
-* `dGhpcyBpcyBub3QgcmVhbA==`
-
----
-
-If you need a specific type (e.g., more paragraphs, technical dummy data, a specific word count, or text for web design), let me know!
+**Need something specific?** Let me know:
+- **Format:** Words, paragraphs, dialogue, or a list?
+- **Tone/Style:** Professional, poetic, cyberpunk, humorous, or pure gibberish?
+- **Length:** Word count or number of paragraphs?
